@@ -1144,6 +1144,9 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    carrefour: { post: '', images: 6, source: 'upload' },
+    bignova: { post: '', images: 4, source: 'upload' },
+    carthago: { post: '', images: 6, source: 'upload' },
     bottleqc: { post: '', images: 6, source: 'upload' },
     arduvia: { post: '', images: 8, source: 'upload' },
     cybertruck: { post: '', images: 4, source: 'upload' },
@@ -1213,6 +1216,20 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'carrefour', title: 'CARREFOUR 3D', repo: 'CARREFOUR', cats: ['web', '3d'], updated: '2026-11', featured: true,
+      video: 'assets/projects/videos/carrefour.mp4',
+      tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'Zustand', 'Tailwind CSS', 'jsPDF', 'Web Audio API', 'JavaScript'],
+      desc: 'Walkable 3D hypermarket where you browse 41 departments, fill your trolley, pay at a simulated checkout and get a digital receipt. A live back office covers sales, stock, staff, promotions and security, and every manager action is reflected in the store, brought to life by a day and night cycle, dynamic weather and around 90 animated shoppers and staff.',
+      features: ['First-person or third-person visit with a trolley through 41 numbered departments, a services gallery, stockroom, car park, Drive and petrol station', 'Simulated checkout with card, PayPal and one-time code flows, VAT breakdown and a digital receipt, with no real payment data stored', 'Manager mode with a real-time dashboard, till, promotions, online orders, stock and expiry, purchasing, HR, scheduling, incidents and exports to Excel, CSV and PDF', 'Back office synced with the 3D store: repainted e-paper price labels, restocking robots, delivery trucks, opening hours, incidents and product recalls', 'Around 90 animated shoppers, staff, security agents and robots that react to promotions, stock-outs, queues and alarms, with live CCTV and anti-theft gates', 'Connected store app with loyalty card, Scan and Go, voice search, shopping lists, product reviews, smart trolley screen and a demand forecasting dashboard', 'About 20,000 products rendered through instancing and procedural texture atlases, with LOD impostors, culling, adaptive quality, procedural sound and accessible controls'] },
+    { id: 'bignova', title: 'BIGNOVA', repo: 'BIGNOVA-', cats: ['web', '3d'], updated: '2026-11', featured: true,
+      tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'GLSL', 'JavaScript'],
+      desc: 'Cinematic, scroll-driven 3D website for a fire-grilled street-food brand that tells the story of a wrap in three scenes: a doner cone sheds shavings, ingredients rain onto a pita, and a wrap sears and splits on a flaming grill. Every 3D object and texture is generated in code, with no images, videos or model files.',
+      features: ['Three-act scroll story driven by a single GSAP master timeline, so the copy and the 3D scenes never drift apart', 'Rotating doner cone with flying, curling shavings in front of a vertical grill with flickering heat panels', 'Ingredient rain onto a pita resting on rippling black silk animated in a custom vertex shader, with garlic sauce splashes and a chilli ribbon', 'Flame shader under the grill grate, rising smoke and a wrap that sears with grill marks, then splits open to reveal its filling', 'Per-scene camera direction with push-ins and pointer parallax, Lenis smooth scrolling and masked headline reveals', 'Colour customiser with six presets and custom pickers for accent, fire, background and text, mirrored into the 3D scene and saved between visits', 'Slide-in navigation drawer, scene pager, chat button, lazy-loaded 3D and adaptive quality for phones'] },
+    { id: 'carthago', title: 'Carthago', repo: 'Carthago', cats: ['web', '3d'], updated: '2026-11', featured: true,
+      video: 'assets/projects/videos/carthago.mp4',
+      tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Zustand', 'Web Audio API', 'JavaScript'],
+      desc: 'Open-world 3D driving game in the browser set across all 24 Tunisian governorates, with smart traffic, public transport, petrol stations, souks and Tunisian pedestrians. Everything is procedural, with no models, textures or HDRs to download, and it plays in English and Arabic on desktop and mobile.',
+      features: ['Procedural Tunisia with regional architecture, shader-built facades, medinas, souks, landscapes from coast to Sahara, day and night cycle and weather', '480 missions, a monumental specialty sculpture at each governorate entrance with a cinematic, photo mode and quest, plus a map, GPS and minimap', 'Living roads: AI traffic, traffic lights, speed limits, radars, A1, A3 and A4 autoroutes, toll plazas and police checkpoints that inspect your papers', 'Accident system with police, SAMU ambulance and recovery truck dispatched along the road network, visible damage and a garage repair bill', 'Get out and walk: louage, bus and taxi stations with tickets and real-route rides, covered souks with haggling and supermarkets with tills', 'Ten drivable vehicles with drive modes, nitro and drift, five camera modes, procedural Web Audio sound and swept collision detection', 'Full English and Arabic with a right-to-left interface, touch controls on mobile and progress saved in the browser'] },
     { id: 'bottleqc', title: 'BottleQC Vision', repo: 'BottleQC-Vision', cats: ['web'], updated: '2026-11', featured: true,
       tech: ['Python', 'YOLO11', 'PyTorch', 'OpenCV', 'ByteTrack', 'FastAPI', 'SQLite', 'Chart.js', 'JavaScript', 'HTML5', 'CSS'],
       desc: 'AI-powered quality control for bottling lines that detects, tracks and counts every bottle in real time, checks cap presence and colour, and reports defects on a live web dashboard. Built around a real product, a 90 cl glass mineral-water bottle with a pink cap, and runnable with no camera thanks to a built-in line simulator.',
