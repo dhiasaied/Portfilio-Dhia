@@ -1144,6 +1144,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    exist: { post: '', images: 6, source: 'upload' },
     carrefour: { post: '', images: 6, source: 'upload' },
     bignova: { post: '', images: 4, source: 'upload' },
     carthago: { post: '', images: 6, source: 'upload' },
@@ -1216,6 +1217,11 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'exist', title: 'EXIST', repo: 'EXIST', cats: ['web', '3d'], updated: '2026-11', featured: true,
+      video: 'assets/projects/videos/exist.mp4',
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'Rapier', 'Node.js', 'Express', 'JavaScript', 'CSS'],
+      desc: 'Immersive 3D menswear store for the Tunisian brand EXIST: a cinematic walk through a 3D boutique followed by the full official catalogue in English, product pages, shopping bag and checkout. The catalogue is synchronised from the official website and translated by a dedicated pipeline, never invented.',
+      features: ['Scroll-driven camera through a 3D storefront with sliding glass doors, shop windows dressed with real products and life-size mannequins', 'Lit wall of ten pieces that drop onto ledges as Rapier rigid bodies, and clothing rails on physics joints that swing at a touch', 'Click any piece to zoom in and open a product panel with gallery, colours, sizes, price and add to bag', 'Full catalogue of 757 products with infinite loading, universes, categories, search, sorting, price and discount filters, an adjustable grid and shareable URLs', 'Shopping bag synced across tabs, and checkout with Click and Collect or home delivery, validated and re-priced on the server', 'Node.js sync and translation pipeline from the official sitemap, with a glossary, retries and atomic writes, plus live catalogue reload', 'Express REST API with an image proxy and cache, server-side SEO with JSON-LD and a sitemap, accessibility and a graceful fallback without WebGL'] },
     { id: 'carrefour', title: 'CARREFOUR 3D', repo: 'CARREFOUR', cats: ['web', '3d'], updated: '2026-11', featured: true,
       video: 'assets/projects/videos/carrefour.mp4',
       tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'Zustand', 'Tailwind CSS', 'jsPDF', 'Web Audio API', 'JavaScript'],
