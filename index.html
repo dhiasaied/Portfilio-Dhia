@@ -1144,6 +1144,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    glossy: { post: '', images: 6, source: 'upload' },
     exist: { post: '', images: 6, source: 'upload' },
     carrefour: { post: '', images: 6, source: 'upload' },
     bignova: { post: '', images: 4, source: 'upload' },
@@ -1217,6 +1218,11 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'glossy', title: 'Glossy', repo: 'Glossy', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/glossy.mp4',
+      tech: ['Symfony 7.4', 'PHP 8.2', 'Twig', 'Three.js', 'GSAP', 'Lenis', 'JavaScript', 'PHPUnit'],
+      desc: 'Immersive 3D beauty boutique where you browse a counter of skincare and make-up, spin each product in your hand, try shades live, drop items into a basket and print your receipt at the register. Every product is a procedural 3D model, and the page, API, checkout pricing and 3D scenes all read from one catalogue file.',
+      features: ['Warmly lit 3D boutique with arched niches, a blossom branch and an oak counter, plus an endless product carousel browsed by drag, buttons or arrow keys', 'Product detail studio with a 3D turntable, deep links and a shade picker that recolours the lipstick, foundation or blush on the model live', 'Ritual checkout: items drop into a 3D wire basket and a 3D cash register counts the total, then prints a beauty receipt with a barcode', 'Twelve products and 27 shades in eleven procedural packaging types with canvas-drawn Glossy print artwork', 'Product grid where every card has its own live 3D view, plus a bag drawer saved in the browser and re-checked against the server', 'One canvas rendering many scissored 3D views, with the render loop and Lenis scrolling on the GSAP ticker', 'Server-side pricing and stock validation through a Symfony JSON API, AssetMapper with no Node build, PHPUnit tests and accessible controls'] },
     { id: 'exist', title: 'EXIST', repo: 'EXIST', cats: ['web', '3d'], updated: '2026-11', featured: true,
       video: 'assets/projects/videos/exist.mp4',
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'Rapier', 'Node.js', 'Express', 'JavaScript', 'CSS'],
