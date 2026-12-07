@@ -1144,6 +1144,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    amazor: { post: '', images: 2, source: 'upload' },
+    qalamora: { post: '', images: 6, source: 'upload' },
     glossy: { post: '', images: 6, source: 'upload' },
     exist: { post: '', images: 6, source: 'upload' },
     carrefour: { post: '', images: 6, source: 'upload' },
@@ -1211,13 +1213,22 @@
    */
   const CONCEPT_COVERS = ['portfolio-v1', 'petitpas', 'gymly', 'codeascend', 'stageconnect', 'mathly', 'tesla', 'dashpro',
     'tunichic', 'taskflow', 'technihome', 'budget', 'servelink', 'medpartix', 'dashexplorer', 'droneui', 'agentvoiture',
-    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela'];
+    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela', 'cremora'];
 
   const img = (key, n) => Array.from({ length: n }, (_, i) => `assets/linkedin/${key}-${i + 1}.jpg`);
 
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'amazor', title: 'Amazor', repo: 'AMAZOR', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Three.js', 'React Three Fiber', 'Drei', 'Rapier', 'Zustand', 'Vite', 'Web Audio API', 'JavaScript'],
+      desc: 'Browser-based 3D action adventure set in the forests of Tunisia, where Aksil, an Amazigh hunter searching for his missing father, aims, throws and survives against wild boars, guided by the Wizard of the Lamp. Every character, animal, landscape, texture, sound and piece of music is generated procedurally in code.',
+      features: ['Ten throwable weapons with charge-to-throw aiming, from knives and Atlas spears to a returning boomerang and a homing star orb, plus shield blocks, dodges and combos', 'Fair boar AI that takes turns, telegraphs every charge and recovers after it, with seven boar types and five three-phase bosses', 'Survival backpack with bandages, medicine and dates to treat bleeding and infection, alongside health, stamina and shields', 'Tutorial, a five-chapter story and endless levels with optional missions, star ratings, unlockable weapons, outfits and abilities, and 22 achievements', 'Eight regions inspired by real Tunisian places, from Kroumirie to Chenini, with landmarks, wildlife, weather, random events and a Sloughi dog companion', 'Safe camp with cooking, a journal of real facts about Amazigh culture and Tunisian nature, and a photo mode with filters', 'Rapier physics, procedural Web Audio music and sound, three difficulty modes, remappable and touch controls, and extensive accessibility options'] },
+    { id: 'qalamora', title: 'Qalamora', repo: 'Qalamora', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/qalamora.mp4',
+      tech: ['Symfony 7.4', 'PHP 8.2', 'Twig', 'Three.js', 'GSAP', 'JavaScript', 'CSS'],
+      desc: 'Immersive, right-to-left 3D bookshop for one hundred Arabic novels from Tunisia and Egypt, with lifelike books you can browse, pull from the shelf and open. Every book is a procedural physical object with its own binding, finish and cover artwork generated at runtime, and the project ships no cover images.',
+      features: ['Reading-room carousel with one cover facing you, then a scroll-driven camera flight through an arched window as the books cascade onto bookshop shelves', 'Books built as real objects: cloth, linen, leather, dust-jacket and paperback bindings with board thickness, rounded spines, headbands, ribbons and wear', 'Ink, gold and silver foil, blind stamping and embossing across 15 cover layouts, with a stable look derived from each book ID', 'Detail view to turn a book, switch between cover, spine and back, and open it to its endpaper and title page, following Arabic binding conventions', 'Tunisia and Egypt collections with Arabic search that ignores diacritics and letter variants, plus an accessible list of all 100 books', 'Faithful right-to-left Arabic typography with self-hosted fonts, and performance tiers with lazy textures, instancing and shared geometry', 'Symfony service that validates the catalogue, a cached JSON API with ETag, a validation console command and AssetMapper with no Node build'] },
     { id: 'glossy', title: 'Glossy', repo: 'Glossy', cats: ['web', '3d'], updated: '2026-12', featured: true,
       video: 'assets/projects/videos/glossy.mp4',
       tech: ['Symfony 7.4', 'PHP 8.2', 'Twig', 'Three.js', 'GSAP', 'Lenis', 'JavaScript', 'PHPUnit'],
@@ -1332,6 +1343,10 @@
       tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'Material 3'],
       desc: 'Cross-platform fitness app presented as "your intelligent fitness coach", offering personalised training programmes, progress tracking and a virtual AI coach in a dark, performance-oriented UI.',
       features: ['Training programmes filterable by goal', 'Visual, motivating progress tracking', 'Rule-based AI coach that adapts sessions (extensible to an LLM API)', 'Local persistence with SharedPreferences', 'Dark Material 3 interface'] },
+    { id: 'cremora', title: 'Cremora', repo: 'Cremora', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Material 3', 'Provider', 'SharedPreferences', 'CustomPainter'],
+      desc: 'Premium Flutter ice cream builder ("Crafted scoop by scoop") where guests design their own treat, base, flavours and toppings, with every layer drawn live as a hand-made vector illustration. A front-end app for Android, iOS and Web with a fully customisable colour theme, using a local catalogue and a simulated kitchen.',
+      features: ['Four-step builder (base, flavours, toppings, finish) with a curved arc wheel you can drag, fling, scroll or tap', 'Live animated preview: scoops drop in with a bounce, toppings pop on, plus layer chips, a 40-step undo history and itemised pricing', 'Every cone, cup, scoop, sauce and sprinkle drawn with CustomPainter, so the app ships no image assets for its food artwork', 'Home with signature creations to remix, seasonal flavours, and a cart that merges identical creations with swipe to delete and undo', 'Simulated live order tracking with a pickup code and progress stepper, order history, favourites and a profile with allergen information', 'Theme Studio with 8 curated palettes, a custom hue ring with richness and depth sliders, and dark mode, applied instantly and saved', 'Feature-first architecture with Provider ChangeNotifier controllers, immutable models, an animated splash and unit tests'] },
     { id: 'vela', title: 'Vela', repo: 'Vela-', cats: ['mobile'], updated: '2026-10', featured: true,
       tech: ['Flutter', 'Dart', 'Material 3', 'CustomPainter', 'InheritedNotifier'],
       desc: 'Premium Flutter parcel-tracking app ("Every parcel, in real time") with a live courier map, animated shipment timelines, in-app courier chat and a dynamic theme studio. A self-contained front-end showcase with simulated courier movement and in-memory sample data, built with no third-party packages.',
