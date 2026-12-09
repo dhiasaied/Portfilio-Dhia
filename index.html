@@ -1198,25 +1198,25 @@
     aistack: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7435502663473094658/', images: 7 },
     animalia: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7428570279255195648/', images: 9 },
     autotech: { post: '', images: 5, source: 'upload' },
-    balancedlife: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7403549190699532289/', images: 12 },
+    balancedlife: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7403549190699532289/', images: 12, cover: true },
     calmaai: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7393405050628427776/', images: 5 },
-    cheftradizio: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7371517855781175297/', images: 10 },
-    conjurojo: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7378831664560431106/', images: 10 },
+    cheftradizio: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7371517855781175297/', images: 10, cover: true },
+    conjurojo: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7378831664560431106/', images: 10, cover: true },
     cyberpaint: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7508559291449077761/', images: 4 },
     devassess: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7515752175197679616/', images: 7 },
     geovision: { post: '', images: 5, source: 'upload' },
-    globalink: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7380757555892879360/', images: 15 },
+    globalink: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7380757555892879360/', images: 15, cover: true },
     gradix: { post: '', images: 3, source: 'upload' },
-    gymcoach: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7470518512910884864/', images: 9 },
+    gymcoach: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7470518512910884864/', images: 9, cover: true },
     hamborghini: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7517380232291598337/', images: 12 },
-    horizia: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7369071386847252481/', images: 9 },
+    horizia: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7369071386847252481/', images: 9, cover: true },
     jfxsomme: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7511192567833751552/', images: 2 },
     jfxtext: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7511027916349255681/', images: 2 },
-    mamisazules: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7366517771263795203/', images: 19 },
-    mathgo: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7377402353475473408/', images: 11 },
-    mindlift: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7433691832074735616/', images: 13 },
+    mamisazules: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7366517771263795203/', images: 19, cover: true },
+    mathgo: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7377402353475473408/', images: 11, cover: true },
+    mindlift: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7433691832074735616/', images: 13, cover: true },
     motomarine: { post: '', images: 1, source: 'upload' },
-    mundolibro: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7373729066639667200/', images: 8 },
+    mundolibro: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7373729066639667200/', images: 8, cover: true },
     nanabana: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7461444453136785409/', images: 5 },
     neotube: { post: '', images: 6, source: 'upload' },
     nexora: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7462514563138297856/', images: 7 },
@@ -1232,7 +1232,7 @@
     travelai: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7458656554746253312/', images: 10 },
     velabelleza: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7367997994018779136/', images: 6 },
     vibelex: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7465919474764800000/', images: 10 },
-    vistalia: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7405991394387030016/', images: 13 },
+    vistalia: { post: 'https://www.linkedin.com/feed/update/urn:li:activity:7405991394387030016/', images: 13, cover: true },
   };
   /* DEV_MEDIA:END */
 
@@ -1243,7 +1243,7 @@
    */
   const CONCEPT_COVERS = ['portfolio-v1', 'petitpas', 'gymly', 'codeascend', 'stageconnect', 'mathly', 'tesla', 'dashpro',
     'tunichic', 'taskflow', 'technihome', 'budget', 'servelink', 'medpartix', 'dashexplorer', 'droneui', 'agentvoiture',
-    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela', 'cremora', 'pizzune'];
+    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela', 'cremora', 'pizzune', 'goldenslice'];
 
   const img = (key, n) => Array.from({ length: n }, (_, i) => `assets/linkedin/${key}-${i + 1}.jpg`);
 
@@ -1373,6 +1373,10 @@
       tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'Material 3'],
       desc: 'Cross-platform fitness app presented as "your intelligent fitness coach", offering personalised training programmes, progress tracking and a virtual AI coach in a dark, performance-oriented UI.',
       features: ['Training programmes filterable by goal', 'Visual, motivating progress tracking', 'Rule-based AI coach that adapts sessions (extensible to an LLM API)', 'Local persistence with SharedPreferences', 'Dark Material 3 interface'] },
+    { id: 'goldenslice', title: 'Golden Slice', repo: 'Golden-Slice', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Material 3', 'Provider', 'SharedPreferences', 'CustomPainter', 'Google Fonts'],
+      desc: 'Playful Flutter toast-bar ordering app ("Toast, but make it golden") where guests toast a slice, butter it, stack toppings and have their order wrapped for pick-up in a hands-on kitchen scene, with a live itemised receipt and a custom colour theme. Every illustration is drawn in code, and orders and preferences are stored on the device.',
+      features: ['Interactive toaster with lever, glowing slots and heat waves, three toast shades and four breads, each with its own colours and texture', 'Butter station with an animated spreading knife, eleven ingredients added by tap or drag and drop, a top slice, undo and start over', 'Live receipt with removable items, an animated total and a zig-zag paper edge, shown as a bottom sheet on phones', 'Wrap it up animation with gingham paper and a stamped sticker, then an order confirmation with pick-up time', 'Menu of six signature recipes with filters and Hero transitions, plus order history with statistics, swipe to delete and reorder', 'Studio with eight accent presets, a custom hue, saturation and brightness mixer, five canvas tones and light, dark or system modes', 'All artwork drawn with CustomPainter, a builder state machine and Provider controllers, with an animated splash and automated tests'] },
     { id: 'pizzune', title: 'Pizzune', repo: 'Pizzune', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Material 3', 'Provider', 'SharedPreferences', 'CustomPainter'],
       desc: 'Premium Flutter pizza-ordering app ("Craft your pizza, topping by topping") with a live builder where every choice lands on an animated pizza in real time, as the price and calories update. It covers the full journey from menu to cart, checkout and live order tracking, with a Theme Studio to restyle the whole app, for Android, iOS and Web.',
@@ -2774,6 +2778,12 @@
       p.images = Array.from({ length: m.images }, (_, i) => `assets/projects/${p.id}-${i + 1}.jpg`);
       p.thumbs = Array.from({ length: m.images }, (_, i) => `assets/projects/thumbs/${p.id}-${i + 1}.jpg`);
     }
+    // Mobile apps: a preview cover recreated from the app's real screens leads the gallery
+    if (m.cover && p.images) {
+      p.images = [`assets/projects/previews/${p.id}.jpg`, ...p.images];
+      p.thumbs = [`assets/projects/previews/thumbs/${p.id}.jpg`, ...(p.thumbs || [])];
+      p.hasCover = true;
+    }
     if (m.post) p.linkedin = m.post;
     p.imageSource = m.source === 'upload' ? 'project screenshots' : 'LinkedIn post';
   });
@@ -2847,7 +2857,7 @@
       const feats = (p.features || []).length;
       return `
       <article class="card glow pcard dev-card enter" style="--d:${Math.min(i % PAGE, 8) * 0.04}s">
-        <div class="cover"${p.video ? ` data-preview="${esc(p.video)}"` : ''}>${cover}${p.video ? `<button class="cover-play" type="button" data-open="${p.id}" aria-label="Play the ${esc(p.title)} video">${icon('i-play')}</button>` : ''}<span class="badge" style="--c:${CAT_COLOR[cat]}"><i></i>${esc(p.cats.map(c => CAT_LABEL[c]).join(' · '))}</span>${p.featured ? `<span class="badge is-featured">${icon('i-star')}Featured</span>` : ''}${p.video ? `<span class="badge shots">${icon('i-play')}Video · ${p.images.length - 1} stills</span>` : p.concept ? `<span class="badge shots">${icon('i-layers')}Concept cover</span>` : p.images && p.images.length > 1 ? `<span class="badge shots">${icon('i-image')}${p.images.length} screenshots</span>` : ''}</div>
+        <div class="cover"${p.video ? ` data-preview="${esc(p.video)}"` : ''}>${cover}${p.video ? `<button class="cover-play" type="button" data-open="${p.id}" aria-label="Play the ${esc(p.title)} video">${icon('i-play')}</button>` : ''}<span class="badge" style="--c:${CAT_COLOR[cat]}"><i></i>${esc(p.cats.map(c => CAT_LABEL[c]).join(' · '))}</span>${p.featured ? `<span class="badge is-featured">${icon('i-star')}Featured</span>` : ''}${p.video ? `<span class="badge shots">${icon('i-play')}Video · ${p.images.length - 1} stills</span>` : p.concept ? `<span class="badge shots">${icon('i-layers')}Concept cover</span>` : p.images && p.images.length > 1 ? `<span class="badge shots">${icon('i-image')}${p.images.length - (p.hasCover ? 1 : 0)} screenshots</span>` : ''}</div>
         <div class="pbody">
           <div class="ptop"><h3>${esc(p.title)}</h3><span class="year">${fmtDate(p.updated)}</span></div>
           <p>${esc(p.desc)}</p>
@@ -3068,6 +3078,8 @@
       const fromLinkedIn = p.imageSource === 'LinkedIn post' || (isUx && p.linkedin);
       const source = p.concept
         ? `Concept cover designed for this portfolio from the project's name and description. It is not a screenshot of the application.${p.demo ? ' Use Live Demo to see the real project.' : ''}`
+        : p.hasCover && fromLinkedIn
+        ? `Preview cover recreated from the app's real screens, followed by the original visuals from the LinkedIn post.${p.linkedin ? ` <a href="${esc(p.linkedin)}" target="_blank" rel="noopener">Open original post ${icon('i-external')}</a>` : ''}`
         : fromLinkedIn
         ? `Original visuals from the LinkedIn post.${p.linkedin ? ` <a href="${esc(p.linkedin)}" target="_blank" rel="noopener">Open original post ${icon('i-external')}</a>` : ''}`
         : p.imageSource === 'video' ? 'Original video walkthrough of the project, followed by stills from the same recording.'
