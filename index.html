@@ -1174,6 +1174,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    birthday: { post: '', images: 4, source: 'upload' },
     amazor: { post: '', images: 2, source: 'upload' },
     qalamora: { post: '', images: 6, source: 'upload' },
     glossy: { post: '', images: 6, source: 'upload' },
@@ -1250,6 +1251,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'birthday', title: 'Birthday Website', repo: 'Birthday-Website', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'Three.js', 'WebGL', 'IndexedDB', 'Python'],
+      desc: 'Interactive two-page 3D birthday experience: a letter that opens from a floating envelope, followed by a celebration around a candlelit cake, fully customisable with names, messages, themes, photos and music through a visual editor, without writing a line of code. Built in plain HTML, CSS and JavaScript with Three.js, with no build step or server.',
+      features: ['Letter page: a 3D envelope floating among hearts or stars, whose wax seal breaks so the letter rises and unfolds into a readable sheet', 'Celebration page: a procedural three-tier 3D cake with 1 to 12 candles you can blow out, falling petals, confetti and a surprise card', '3D polaroid photo gallery that never crops images, plus a full-quality lightbox with captions and keyboard navigation', 'Visual editor with live desktop and phone preview for names, age, letter and celebration texts, 6 occasion presets, decorations and candles', 'Seven themes that restyle both the interface and the 3D scenes, from Rose and Wine to Midnight Sky and Ocean Breeze', 'Up to 12 photos and your own music upload, saved in the browser with localStorage and IndexedDB, and exported as one file to share', 'Works straight from the file system with a cinematic page transition, background music, a no-3D fallback and reduced motion support'] },
     { id: 'amazor', title: 'Amazor', repo: 'AMAZOR', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Three.js', 'React Three Fiber', 'Drei', 'Rapier', 'Zustand', 'Vite', 'Web Audio API', 'JavaScript'],
       desc: 'Browser-based 3D action adventure set in the forests of Tunisia, where Aksil, an Amazigh hunter searching for his missing father, aims, throws and survives against wild boars, guided by the Wizard of the Lamp. Every character, animal, landscape, texture, sound and piece of music is generated procedurally in code.',
