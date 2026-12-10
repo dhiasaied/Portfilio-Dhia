@@ -1174,6 +1174,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    cafe: { post: '', images: 6, source: 'upload' },
     birthday: { post: '', images: 4, source: 'upload' },
     amazor: { post: '', images: 2, source: 'upload' },
     qalamora: { post: '', images: 6, source: 'upload' },
@@ -1251,6 +1252,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'cafe', title: 'Café Sidi Bouhdid', repo: 'cafe-sidi-bouhdid', cats: ['web'], updated: '2026-12', featured: true,
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'Lucide', 'JSON-LD'],
+      desc: 'Interactive French-language menu for Café Sidi Bouhdid, presented as a navy leather menu book with a gold-foil logo that opens with a 3D page turn to reveal every category, item and price from the café\'s printed menu. Fully static, with no frameworks, build step or server.',
+      features: ['Closed book cover in navy leather with a gold-foil logo, double gold frame, eight-point stars and a slow light sweep, opened by click, keyboard or swipe', 'Cover that swings 180° on its spine as the book slides to the centre, then closes by turning the pages back to the start', 'Ten menu pages with 13 categories, every item, description and price transcribed exactly from the printed menu', 'Interactive table of contents, animated page turns, corner dragging on desktop, swiping on touch and a live page counter', 'Two-page spreads on large screens and one page at a time on phones, with direct links that open the book at any category', 'Custom logo inspired by Tunisian doors, 28 product photos placed as in the printed menu, and structured data for search engines', 'Full keyboard support, inert hidden pages, reduced motion support and a readable no-JavaScript fallback'] },
     { id: 'birthday', title: 'Birthday Website', repo: 'Birthday-Website', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['HTML5', 'CSS3', 'JavaScript', 'Three.js', 'WebGL', 'IndexedDB', 'Python'],
       desc: 'Interactive two-page 3D birthday experience: a letter that opens from a floating envelope, followed by a celebration around a candlelit cake, fully customisable with names, messages, themes, photos and music through a visual editor, without writing a line of code. Built in plain HTML, CSS and JavaScript with Three.js, with no build step or server.',
