@@ -1176,6 +1176,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    sofrania: { post: '', images: 6, source: 'upload' },
     cafe: { post: '', images: 6, source: 'upload' },
     birthday: { post: '', images: 4, source: 'upload' },
     amazor: { post: '', images: 2, source: 'upload' },
@@ -1254,6 +1255,11 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'sofrania', title: 'Sofrania', repo: 'Sofrania', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/sofrania.mp4',
+      tech: ['Symfony 7.4', 'PHP 8.2', 'Twig', 'Three.js', 'GSAP', 'Lenis', 'JavaScript', 'PHPUnit'],
+      desc: 'Scroll-driven 3D Tunisian table where visitors move through fifteen traditional dishes and desserts, turn each plate by hand, explore the whole spread at once and book a seat with their pre-order. Named after the sofra, the low shared family table, it builds the whole 3D scene in the browser from a single JSON catalogue served by Symfony.',
+      features: ['Fifteen dish chapters, from couscous and lablabi to makroudh and assida zgougou, each swapped in with a lift, spin and spice-particle animation as you scroll', 'Savoury dishes sculpted into real 3D relief from their own photographs, plus modelled pastries and regional tableware such as clay gsaa and Nabeul-style plates', 'Dressed walnut table with halfa mats, harissa, tabouna bread and mint tea, with shader-driven steam and pointer parallax', 'Drag to turn any dish, click to open a detail window with photo, Arabic name, ingredients, heat level and cooking time', 'La sofra gallery of all fifteen dishes around a central couscous, plus a menu grid filterable by course', 'My sofra pre-order list saved in the browser and a reservation form validated by the Symfony JSON API, with a booking reference', 'Deep links to every dish, adaptive rendering quality, keyboard support, reduced motion support and PHPUnit tests'] },
     { id: 'cafe', title: 'Café Sidi Bouhdid', repo: 'cafe-sidi-bouhdid', cats: ['web'], updated: '2026-12', featured: true,
       tech: ['HTML5', 'CSS3', 'JavaScript', 'Lucide', 'JSON-LD'],
       desc: 'Interactive French-language menu for Café Sidi Bouhdid, presented as a navy leather menu book with a gold-foil logo that opens with a 3D page turn to reveal every category, item and price from the café\'s printed menu. Fully static, with no frameworks, build step or server.',
