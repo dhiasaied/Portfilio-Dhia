@@ -1159,7 +1159,9 @@
     stockmind: 'dashboard',
     optitrend: 'landing', photostudio: 'landing', poteria: 'landing', skytunisia: 'landing', psychrono: 'landing',
     electromotion: 'landing', aether: 'landing', intellitools: 'landing', revmoto: 'landing', connectpro: 'landing', cruzroja: 'landing', realestate: 'landing',
-    devscape: 'system'
+    devscape: 'system',
+    mendwell: 'product', clausewise: 'product', plinth: 'product', hearthline: 'product', wayline: 'product', saqia: 'product', qirsh: 'product',
+    qaylula: 'dashboard', pulsegrid: 'dashboard'
   };
 
   /*
@@ -1245,7 +1247,7 @@
    */
   const CONCEPT_COVERS = ['portfolio-v1', 'petitpas', 'gymly', 'codeascend', 'stageconnect', 'mathly', 'tesla', 'dashpro',
     'tunichic', 'taskflow', 'technihome', 'budget', 'servelink', 'medpartix', 'dashexplorer', 'droneui', 'agentvoiture',
-    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela', 'cremora', 'pizzune', 'goldenslice'];
+    'appjson', 'pottery', 'chatmsg', 'snake', 'novoedu', 'python', 'apc', 'vela', 'cremora', 'pizzune', 'goldenslice', 'ludoroyale'];
 
   const img = (key, n) => Array.from({ length: n }, (_, i) => `assets/linkedin/${key}-${i + 1}.jpg`);
 
@@ -1383,6 +1385,10 @@
       tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'Material 3'],
       desc: 'Cross-platform fitness app presented as "your intelligent fitness coach", offering personalised training programmes, progress tracking and a virtual AI coach in a dark, performance-oriented UI.',
       features: ['Training programmes filterable by goal', 'Visual, motivating progress tracking', 'Rule-based AI coach that adapts sessions (extensible to an LLM API)', 'Local persistence with SharedPreferences', 'Dark Material 3 interface'] },
+    { id: 'ludoroyale', title: 'Ludo Royale', repo: 'Ludo-Royale', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'audioplayers', 'vector_math'],
+      desc: 'Offline 3D Ludo game ("The Royal Horse Race") built with Flutter, where colourful horses replace the traditional pawns and race around a tilted 3D board against friends or the computer. Horses, board and die are drawn in code by a custom renderer and every sound is synthesised at runtime, with no server, account or bundled media.',
+      features: ['Vs Computer against one to three opponents, Local Play for two to four players on one device, plus Quick Mode and play on for all places', 'Three AI levels: random moves on Easy, a fixed priority on Medium and full move scoring by capture, risk, progress and safety on Hard', 'Custom 3D renderer that projects, flat-shades and depth-sorts meshes with Canvas.drawVertices for the board, sixteen horses and the die', 'Galloping, capture and arrival animations, eight safe star squares, an optional turn timer and a victory podium with confetti', 'Complete classic rules in a pure Dart engine covered by automated tests, shared by human players and the AI', 'Automatic saving with resume from the main menu, pause in the background, and sounds synthesised at runtime', 'Flat royal indigo and gold design system with Fredoka type, 48 dp controls and a reduce animations option'] },
     { id: 'goldenslice', title: 'Golden Slice', repo: 'Golden-Slice', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Material 3', 'Provider', 'SharedPreferences', 'CustomPainter', 'Google Fonts'],
       desc: 'Playful Flutter toast-bar ordering app ("Toast, but make it golden") where guests toast a slice, butter it, stack toppings and have their order wrapped for pick-up in a hands-on kitchen scene, with a live itemised receipt and a custom colour theme. Every illustration is drawn in code, and orders and preferences are stored on the device.',
@@ -1545,6 +1551,51 @@
       tech: ['Figma', 'Landing page', 'Responsive design'],
       desc: 'An immersive banner for a high-end real-estate website, combining a modern aesthetic, fluid user experience and intuitive design.',
       features: ['Full-screen banner with modern buildings and luxury residences', 'Light palette of white, pastel blue and grey', 'Central title, subtitle and call to action', 'Clean text-only navigation with a Login button', 'Responsive for desktop, tablet and mobile'] },
+    { id: 'mendwell', title: 'Mendwell', cats: ['design'], updated: '2026-12', design: true, images: img('mendwell', 6),
+      linkedin: FU + '7538225004396683264/',
+      tech: ['Figma', 'Prototyping', 'Service design', 'InsurTech', 'UX writing'],
+      desc: 'Car accident claim experience designed for the hardest ten minutes after a collision: instead of asking for policy numbers, it opens by making sure nobody is hurt and asks only one thing at a time. Prototyped in Figma with a service blueprint, then implemented as a website with the phone flow and the support tools behind it.',
+      features: ['Safety-first accident check', 'Auto-filled claim details', 'Tap to mark car damage', 'Guided photo capture and licence plate reading', 'Progress bar and save for later', 'Case tracker and adjuster view', 'Pale lavender, deep indigo and violet with the Figtree typeface to lower stress'] },
+    { id: 'clausewise', title: 'Clausewise', cats: ['design'], updated: '2026-12', design: true, images: img('clausewise', 4),
+      linkedin: FU + '7538224566750515200/',
+      tech: ['Figma', 'Wireframing', 'Component library', 'LegalTech', 'AI UX'],
+      desc: 'Contract review workspace that helps small businesses read the fine print, such as a bakery owner facing a 36-month logistics agreement with a buried automatic renewal. Its three-column layout was wireframed in Figma with cards and revision styles as reusable components, then delivered as a fully working workspace.',
+      features: ['Contract risk overview', 'Accessible shape-coded clauses', 'Plain-language summary', 'Smart rewording suggestions with confidence', 'Tracked changes in one click and a clean accepted version', 'Negotiation thread and e-signature', 'Newsreader and Schibsted Grotesk type with cobalt actions and an honest legal-advice note'] },
+    { id: 'plinth', title: 'Plinth', cats: ['design'], updated: '2026-12', design: true, images: img('plinth', 5),
+      linkedin: FU + '7538224111827955712/',
+      tech: ['Figma', 'Spatial UI', 'Three.js', 'Component library', 'AEC tech'],
+      desc: 'Immersive architecture review room that replaces flat PDFs with a living 3D structure, so clients approve buildings they can actually picture. The floating panels and toolbar were designed as a Figma component set tuned for depth and legibility, while the volume itself is rendered in WebGL.',
+      features: ['Interactive Three.js 3D model with orbit and zoom', 'Live collaborative session', 'Spatial annotation pins', 'Real-time facade materials and cost', 'Design version comparison', 'Section cut, sun study and walk-in view', 'Solid warm surfaces in concrete grey and oxblood with the Instrument type family'] },
+    { id: 'qaylula', title: 'Qaylula', cats: ['design'], updated: '2026-12', design: true, images: img('qaylula', 2),
+      linkedin: FU + '7538223729453973505/',
+      tech: ['Figma', 'Design system', 'Dashboard', 'Wearable UX', 'Accessibility'],
+      desc: 'Heat-safety platform for construction sites, named after the Arabic midday rest, built for a Dubai project in July with 214 workers speaking several languages. One Figma visual system serves both a supervisor console and a smartwatch, with symbols readable by shape and not only by colour.',
+      features: ['Live heat index dashboard', 'Five-level danger scale', 'Site map with shape-coded markers', 'High-risk worker filter and crew hydration tracking', 'One-click recall to shade', 'Multilingual notifications', 'Smartwatch wellbeing screens in safety yellow, black and alarm red with Archivo type'] },
+    { id: 'hearthline', title: 'Hearthline', cats: ['design'], updated: '2026-12', design: true, images: img('hearthline', 5),
+      linkedin: FU + '7538223075809648640/',
+      tech: ['Figma', 'Prototyping', 'Accessibility', 'Inclusive design', 'CareTech'],
+      desc: 'Family care platform that pairs a detailed hub for relatives with a simple three-button device for an elderly parent living alone, so one tap reaches everyone. Both sides were drawn in parallel in Figma and prototyped together, then built as a working website.',
+      features: ['Family activity timeline', 'Tasks split between siblings', 'Weekly medication tracker with instant dose sync', 'Neighbour support circle', 'Simplified senior tablet UI with adjustable text size', 'Safe hold-for-help alert', 'Atkinson Hyperlegible and Literata in soft plum, butter and sage'] },
+    { id: 'wayline', title: 'Wayline OS', cats: ['design'], updated: '2026-12', design: true, images: img('wayline', 3),
+      linkedin: FU + '7538222673332543488/',
+      tech: ['Figma', 'Automotive HMI', 'Three.js', 'Interaction design', 'Human factors'],
+      desc: 'Electric vehicle cockpit built around a strict reading rule: at highway speed, information must be understood in a single glance. The layout was explored in Figma on frames matching a real dashboard, comparing tile hierarchy and type sizes, then implemented with working controls and fluid motion.',
+      features: ['EV driver cluster', 'Three.js 3D route navigation', 'Charging stop planning', 'Realistic range prediction', 'Unobtrusive voice assistant', 'Large 56 px touch targets and a night mode', 'Warm grey, signal orange and calm green with Barlow Condensed'] },
+    { id: 'saqia', title: 'Saqia', cats: ['design'], updated: '2026-12', design: true, images: img('saqia', 2),
+      linkedin: FU + '7538222349863645184/',
+      tech: ['Figma', 'Wireframing', 'Arabic UX', 'Offline-first', 'Inclusive design'],
+      desc: 'Irrigation advice app for olive growers near Kairouan, named after the traditional waterwheel and designed for falling groundwater, no mobile signal and no time for charts. The Figma process moved from rough one-question-per-screen wireframes to an icon-led language with oversized touch areas, then a working app beside an interactive farm scene.',
+      features: ['Daily smart irrigation advice', 'Large buttons friendly to low literacy, with voice guidance', 'Weekly drop calendar', 'Offline status and last sync', 'Three.js 3D soil moisture map', 'Cooperative well and SMS fallback', 'Arabic first and English ready, in sand, clay and deep blue tones'] },
+    { id: 'qirsh', title: 'Qirsh', cats: ['design'], updated: '2026-12', design: true, images: img('qirsh', 1),
+      linkedin: FU + '7538222080937435136/',
+      tech: ['Figma', 'Prototyping', 'FinTech', 'UX writing', 'Trust design'],
+      desc: 'Payments app for North African freelancers billing clients abroad, built on one commitment: complete disclosure of every cost before anyone confirms. The payout flow and incoming payments were mapped as Figma wireframes and refined until a non-specialist could read the cost explanation in seconds.',
+      features: ['Multi-currency wallet in USD, EUR and TND', 'Transparent fee breakdown with zero exchange-rate margin', 'Thirty-minute price lock', 'Standard or instant withdrawals', 'Invoice builder with live preview', 'Guided identity verification', 'Earnings chart and tax report in cream, deep green and terracotta'] },
+    { id: 'pulsegrid', title: 'Pulsegrid', cats: ['design'], updated: '2026-12', design: true, images: img('pulsegrid', 4),
+      linkedin: FU + '7538221843015426049/',
+      tech: ['Figma', 'Dashboard design', 'Data visualisation', 'Three.js', 'HealthTech'],
+      desc: 'Hospital ward dashboard that lets a charge nurse see every bed at a glance on one screen, for a fictional cardiology unit: who can go home, which rooms are free and what holds everyone else back. It began as Figma wireframes and an information hierarchy, then became a working web app with a responsive floor plan.',
+      features: ['Interactive Three.js 3D ward map', 'Real-time occupancy tracking', 'Patient details on demand', 'Status and acuity views with a colour-blind-friendly legend', 'Smart discharge queue', 'One-click transfer assignment', 'Wall display and mobile layout'] },
 
     // ---------- Other repositories ----------
     { id: 'gradix', title: 'Gradix', repo: 'Gradix', cats: ['web'], updated: '2026-10', tech: ['HTML', 'CSS', 'JavaScript'],
