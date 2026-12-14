@@ -1176,6 +1176,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    polyform: { post: '', images: 2, source: 'upload' },
     sofrania: { post: '', images: 2, source: 'upload' },
     cafe: { post: '', images: 6, source: 'upload' },
     birthday: { post: '', images: 4, source: 'upload' },
@@ -1255,6 +1256,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'polyform', title: 'Polyform', repo: 'Polyform', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['HTML5', 'CSS3', 'JavaScript', 'Three.js', 'SVG', 'Canvas 2D', 'Web APIs'],
+      desc: 'Collection of nine interactive UI/UX concepts brought together under one home page, each designed as a distinct product for a fictional company in a different industry, from hospital operations and fintech to agriculture, automotive and legal tech, with its own palette, typography, components and interaction model. A static site in plain HTML, CSS and JavaScript with no framework, build step or server.',
+      features: ['Nine working prototypes: Pulsegrid, Qirsh, Saqia, Wayline OS, Hearthline, Qaylula, Plinth, Clausewise and Mendwell, each with a distinct visual identity', 'Home page with colour-coded cards showing each sector, product summary and four-colour palette, plus instant search with a keyboard shortcut and a result count', 'Collection navigation bar on every concept page with previous and next links, animated page transitions and staggered section reveals', 'Interactive 3D scenes with Three.js in Pulsegrid, Saqia, Wayline OS and Plinth, including an orbitable building model', 'Every control performs an action: queue sorting, shift handover export, PDF tax reports and CSV exports generated in the browser, a signature pad and incident reports', 'Interfaces shaped around real contexts, such as right-to-left Arabic with spoken advice for farmers and glanceable tiles for drivers', 'Flat colour only, status shown by shape and text as well as colour, keyboard access, ARIA live regions and reduced motion support, all fully responsive'] },
     { id: 'sofrania', title: 'Sofrania', repo: 'Sofrania', cats: ['web', '3d'], updated: '2026-12', featured: true,
       video: 'assets/projects/videos/sofrania.mp4',
       tech: ['Symfony 7.4', 'PHP 8.2', 'Twig', 'Three.js', 'GSAP', 'Lenis', 'JavaScript', 'PHPUnit'],
