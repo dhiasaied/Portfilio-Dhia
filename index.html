@@ -1176,6 +1176,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    railora: { post: '', images: 5, source: 'upload' },
+    traveler: { post: '', images: 1, source: 'upload' },
     polyform: { post: '', images: 2, source: 'upload' },
     sofrania: { post: '', images: 2, source: 'upload' },
     cafe: { post: '', images: 6, source: 'upload' },
@@ -1256,6 +1258,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'railora', title: 'RAILORA', repo: 'RAILORA', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'Lucide', 'JavaScript', 'CSS3'],
+      desc: 'Interactive 3D journey and seat-booking experience for the Tunis to Annaba international train. A crimson diesel locomotive and three passenger coaches cross a sunlit desert as visitors scroll through the engine, the route, the classes and the timetable, then the coach roofs lift away so travellers can pick their exact seat or berth in 3D and receive a printable ticket. The train, interiors and landscape are all built in code, with no 3D model files, images or videos.',
+      features: ['Six scroll-driven chapters (arrival, engine, route, classes, timetable and booking), each with its own camera shot that keeps the train beside the text', 'Procedural locomotive with turning six-wheel bogies, and three coaches with distinct interiors: First Class tables, Second Class aisle seating and four-berth couchettes', 'Lifting roofs and sinking walls that turn every carriage into a live seat map seen from above', 'Seat picking in 3D with tooltips, free, selected and taken states, and upper or lower berth levels in the couchette', 'Booking panel with direction, one way or return, real departure days only, and adults, children and infants with the real child policy', 'Real timetable, six stops with both customs posts, and live pricing in Tunisian or Algerian dinars', 'Printable boarding-pass ticket with a booking reference, animated loading screen and responsive layouts for phones, tablets and desktops'] },
     { id: 'polyform', title: 'Polyform', repo: 'Polyform', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['HTML5', 'CSS3', 'JavaScript', 'Three.js', 'SVG', 'Canvas 2D', 'Web APIs'],
       desc: 'Collection of nine interactive UI/UX concepts brought together under one home page, each designed as a distinct product for a fictional company in a different industry, from hospital operations and fintech to agriculture, automotive and legal tech, with its own palette, typography, components and interaction model. A static site in plain HTML, CSS and JavaScript with no framework, build step or server.',
@@ -1396,6 +1402,10 @@
       tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'Material 3'],
       desc: 'Cross-platform fitness app presented as "your intelligent fitness coach", offering personalised training programmes, progress tracking and a virtual AI coach in a dark, performance-oriented UI.',
       features: ['Training programmes filterable by goal', 'Visual, motivating progress tracking', 'Rule-based AI coach that adapts sessions (extensible to an LLM API)', 'Local persistence with SharedPreferences', 'Dark Material 3 interface'] },
+    { id: 'traveler', title: 'TRAVELER', repo: 'TRAVELER', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'CustomPainter', 'Google Fonts'],
+      desc: 'Transit app for an imagined elevated metro across the Tunisian Sahara, combining the conventions of a modern subway app (journey planning, live departures, a network map and digital passes) with the scenery and culture of southern Tunisia. Its 4 lines serve 22 stations at real desert places such as Tozeur, Chott el Jerid, Douz and Tataouine, and every landscape is painted in code with no image assets. Timetables and the wallet are simulated on the device.',
+      features: ['Animated splash and three-page onboarding over painted desert scenes, then a five-tab shell: Home, Map, Plan, Tickets and Profile', 'Home with a live next-train countdown, quick actions, saved routes, line status and an Explore the desert carousel', 'Zoomable schematic network map over the salt lake and dune relief, with line filters, station search and station preview sheets', 'Journey planner with Dijkstra routing across line changes, the next three departures and fares in Tunisian dinar, plus a live journey simulation', 'Station pages with a split-flap departures board, and line pages with headways, service status and a stop timeline', 'Flipping 3D Traveler card, four passes from Single Ride to Nomad Pass, ticket stubs with live validity and a full-screen pass code', 'Theme Studio with six desert palettes and a custom colour mixer that repaints every screen, desert night mode, reduce motion and 21 tests'] },
     { id: 'ludoroyale', title: 'Ludo Royale', repo: 'Ludo-Royale', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'audioplayers', 'vector_math'],
       desc: 'Offline 3D Ludo game ("The Royal Horse Race") built with Flutter, where colourful horses replace the traditional pawns and race around a tilted 3D board against friends or the computer. Horses, board and die are drawn in code by a custom renderer and every sound is synthesised at runtime, with no server, account or bundled media.',
