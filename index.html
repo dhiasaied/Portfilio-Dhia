@@ -1176,6 +1176,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    rolex: { post: '', images: 9, source: 'upload' },
     railora: { post: '', images: 5, source: 'upload' },
     traveler: { post: '', images: 1, source: 'upload' },
     polyform: { post: '', images: 2, source: 'upload' },
@@ -1258,6 +1259,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'rolex', title: 'ROLEX', repo: 'ROLEX', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'React Postprocessing', 'GSAP', 'Lenis', 'Zustand', 'Web Audio API', 'JavaScript', 'CSS3'],
+      desc: 'Interactive 3D story about a yellow gold watch inspired by the Rolex Oyster Perpetual, taken apart piece by piece and reassembled as you scroll. One camera travels through nine chapters covering the dial, crown, bracelet and running movement, with the watch, the room and every texture generated in code. Unofficial design concept, not affiliated with, sponsored by or endorsed by Rolex.',
+      features: ['Nine scroll-driven chapters where camera, assembly state and text move together, with a chapter rail for direct navigation', 'Detailed watch modelled in code: a fluted bezel with 120 ridges, a champagne sunray dial, a three-link bracelet and a folding clasp', 'Running movement with a gear train, escapement, swinging rotor and a balance oscillating at 4 Hz', 'Hold to stop time, a control that freezes the clock and scatters the watch, plus drag to orbit and 3D callouts that follow each part', 'Edition picker with Champagne, Onyx, Emerald and Ivory dials that carries through to the final chapter and the demo reservation form', 'Optional ticking sound synthesised in the browser and a live readout of the simulated time', 'Three rendering quality tiers that adapt to the device, dedicated portrait camera framing, keyboard access and reduced motion support'] },
     { id: 'railora', title: 'RAILORA', repo: 'RAILORA', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'Lucide', 'JavaScript', 'CSS3'],
       desc: 'Interactive 3D journey and seat-booking experience for the Tunis to Annaba international train. A crimson diesel locomotive and three passenger coaches cross a sunlit desert as visitors scroll through the engine, the route, the classes and the timetable, then the coach roofs lift away so travellers can pick their exact seat or berth in 3D and receive a printable ticket. The train, interiors and landscape are all built in code, with no 3D model files, images or videos.',
