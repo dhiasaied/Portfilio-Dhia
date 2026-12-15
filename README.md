@@ -136,7 +136,8 @@ The stylesheet defines breakpoints at `1100px`, `1000px`, `900px`, `640px`, `600
 
 - GitHub: [@dhiasaied](https://github.com/dhiasaied)
 - LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
+- TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
 
 ## License
 
-No license file is currently included in this repository. All rights are reserved by the author unless a license is added.
+© Dhia Eddine Saied — All Rights Reserved.
