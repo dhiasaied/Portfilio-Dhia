@@ -555,6 +555,20 @@
   .feat li::after { content: ""; position: absolute; left: 5px; top: calc(.2em + 5px); width: 7px; height: 4px; border-left: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(-45deg); }
   .tech-list { display: flex; flex-wrap: wrap; gap: 6px; }
   .tech-list .stackline { width: 100%; margin-bottom: 4px; }
+  /* Colour chart: a fan deck of the project's own colours (UI/UX projects) */
+  .fan { padding: 14px 12px 12px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, .03); }
+  .fan-deck { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; overflow: visible; }
+  .fan-card { cursor: pointer; transform: rotate(var(--a)); transition: transform .7s var(--ease) calc(var(--i) * 25ms); }
+  .fan-deck.is-closed .fan-card { transform: rotate(40deg); transition: none; }
+  .fan-card > g { transition: transform .3s var(--ease); }
+  .fan-card.is-on > g { transform: translateY(-26px); }
+  .fan-paper { fill: #fbf9f2; stroke: rgba(40, 34, 24, .16); stroke-width: 1.5; }
+  .fan-ink { stroke: rgba(40, 34, 24, .14); stroke-width: 1.5; }
+  .fan-codes { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 12px; }
+  .fan-codes button { display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; font: 500 11.5px/1 var(--font-mono); color: var(--text-2); transition: border-color .2s, color .2s, background .2s; }
+  .fan-codes button.is-on, .fan-codes button:focus-visible { border-color: var(--accent); color: var(--text); background: var(--accent-soft); }
+  .fan-codes i { flex: none; width: 16px; height: 16px; border-radius: 5px; background: var(--sw); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22); }
+  @media (prefers-reduced-motion: reduce) { .fan-card, .fan-card > g { transition: none; } }
   .modal-actions { flex: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 16px 30px 20px; border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(11, 15, 24, .6), #0b0f18); }
   .modal-actions .btn { flex: 1 1 auto; }
   .modal-actions:empty { display: none; }
@@ -748,6 +762,7 @@
   <symbol id="i-pen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 19 7-7 3 3-7 7-3-3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5ZM2 2l7.6 7.6"/><circle cx="11" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
   <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
   <symbol id="i-tool" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 0-5-5L14 6l.7.3ZM3 21l6-6"/></symbol>
+  <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2.2a1.9 1.9 0 0 0-1.4 3.1c.9 1.1.2 2.9-2.4 2.9Z"/><path d="M7.5 12h.01M9.5 7.5h.01M14.5 7.5h.01M17 11.5h.01"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 2 10 5-10 5L2 7l10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
   <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 20s-8-4.9-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6.1-8 11-8 11Z"/></symbol>
@@ -827,9 +842,9 @@
       </div>
       <div class="about-grid">
         <div class="about-text reveal">
-          <p>I'm <strong>Dhia Eddine Saied</strong>, a Full Stack Developer from Nabeul, Tunisia, with a Higher Technician Diploma in Web Development and hands-on experience designing, building and maintaining web applications, from <strong>RESTful APIs and MVC back ends</strong> to <strong>component-driven SPA front ends</strong>.</p>
-          <p>My stack spans Angular, React, Symfony, Node.js / Express.js and Flutter, backed by MySQL, SQL Server, SQLite and Firebase. On the design side, I prototype complete product experiences in <strong>Figma</strong>, including dashboards, design systems and mobile flows, before turning them into production-ready code.</p>
-          <p>I care about clean, maintainable and documented code, web security (SQL-injection and CSRF prevention), performance, and accessible interfaces. I'm used to working independently in distributed teams with Git/GitHub, Scrum/Kanban and asynchronous communication.</p>
+          <p>I'm <strong>Dhia Eddine Saied</strong>, a <strong>Full-Stack Developer and UI/UX Designer</strong> who creates web applications and mobile apps as well as immersive 3D websites and AI-powered products. I shape the experience and write the code behind it, so your idea reaches its users intact. Nothing gets lost between the vision and the launch because the same person cares for both.</p>
+          <p>I begin by listening. Before drawing a single screen I want to understand who will use it and what stands in their way. From there I look for the simplest path and make the next step feel obvious. Depth and motion are there to spark curiosity while artificial intelligence earns its place by saving time and leaving humans in control. Beneath the surface is a fast and secure foundation with accessibility considered from the start and a clean structure that others can confidently extend.</p>
+          <p>I collaborate easily with creative and technical teams and stay just as reliable when working alone. I explain my decisions in plain words and keep everyone informed as the work moves forward. Speaking several languages helps me adapt to new colleagues and clients. I am available for <strong>remote or hybrid or on-site roles</strong> across development and design and I also welcome freelance missions and lasting partnerships. If you have something ambitious in mind I would love to hear about it.</p>
           <div class="pillars">
             <article class="card glow pillar reveal" style="--d:.05s"><div class="ico"><svg><use href="#i-code"/></svg></div><h3>Full-stack delivery</h3><p>API design, business logic and responsive SPA interfaces.</p></article>
             <article class="card glow pillar reveal" style="--d:.12s"><div class="ico"><svg><use href="#i-pen"/></svg></div><h3>Product design</h3><p>User-centred Figma prototypes and design systems.</p></article>
@@ -1028,6 +1043,7 @@
         <div class="meta" id="m-meta"></div>
         <h3 id="m-title"></h3>
         <p class="desc" id="m-desc"></p>
+        <div class="info-section" id="m-fan-wrap" hidden><h4><svg aria-hidden="true"><use href="#i-palette"/></svg><span>Colour chart</span></h4><div class="fan" id="m-fan"></div><span class="sr-only" id="m-fan-status" role="status"></span></div>
         <div class="info-section" id="m-feat-wrap"><h4><svg aria-hidden="true"><use href="#i-layers"/></svg><span>Key features</span></h4><ul class="feat" id="m-feat"></ul></div>
         <div class="info-section"><h4><svg aria-hidden="true"><use href="#i-code"/></svg><span id="m-tech-title">Technologies</span></h4><div class="tech-list" id="m-tech"></div></div>
       </div>
@@ -1176,6 +1192,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    mimoramundo: { post: '', images: 6, source: 'upload' },
+    drawlias: { post: '', images: 6, source: 'upload' },
     rolex: { post: '', images: 9, source: 'upload' },
     railora: { post: '', images: 5, source: 'upload' },
     traveler: { post: '', images: 1, source: 'upload' },
@@ -1259,6 +1277,16 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'mimoramundo', title: 'MimoraMundo', repo: 'MimoraMundo', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/mimoramundo.mp4',
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'React Router', 'GLSL', 'Web Audio API', 'JavaScript', 'CSS3', 'Python'],
+      desc: 'Scroll-driven 3D website for the MimoraMundo YouTube channel, which shares calm, educational videos for children with autism and their families. Visitors travel through a night-time toy tower with four light-up toy explorers, then move on to pages for the channel, its videos and an interactive playroom. Gentle pacing, optional sound and a calm mode respect sensory needs.',
+      features: ['Scroll journey through six levels of a toy tower, past an opening roof, a toy globe, a ring of video posters and a gallery of friends', 'Four characters with animated LED faces that blink, follow the pointer in key scenes and change expression', 'Playroom with four activities: match the shapes, faces and feelings, guided breathing and a playable xylophone', 'Video library with topics, lengths and tips to try at home, played inside the page or on YouTube', 'Calm mode that slows ambient movement, sound off by default and reduced motion support', 'Seven hidden stars to find, also reachable from the keyboard, and a swarm of about 4,200 light particles that redraws itself into symbols', 'Characters and environments generated in code, with quality that adapts to the frame rate and layouts for desktop, tablet and phone'] },
+    { id: 'drawlias', title: 'DRAWLIAS', repo: 'DRAWLIAS', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/drawlias.mp4',
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Zustand', 'React Router', 'JavaScript', 'CSS3', 'Python', 'OpenCV'],
+      desc: 'Walkable 3D art gallery and online shop where visitors move along graffiti-covered walls, step up to a piece, turn it in their hands and buy it. Nineteen paintings, drawings and painted objects hang in three real-time 3D rooms, and a scroll-driven About page tells the story of the studio as a single day. Front-end application with a demo checkout: no payment is taken and orders stay in the browser.',
+      features: ['Three themed rooms, Pop & Street, Tender Things and Machine Memory, explored by scrolling, dragging, swiping or with the arrow keys', 'Every piece opens in the live 3D scene and turns by dragging, from framed canvases to a ceramic plate and two sculptures, each with its own shareable URL', 'Interactive spray cans to paint on the gallery wall, a 3D signature extruded from a photo of the original tag, and paint-wipe transitions between rooms', 'Catalogue with room filters and price sorting, plus a cart that is kept after a page reload', 'Three-step demo checkout with field-by-field validation, delivery options and a printable receipt', 'About page running from 05:40 to 23:30, with paintings flying through 3D space, a picture that assembles itself and cut-paper scene changes', 'Rendering on demand, resolution that adapts to the frame rate, camera framing for desktop, tablet and phone, and reduced motion support'] },
     { id: 'rolex', title: 'ROLEX', repo: 'ROLEX', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'React Postprocessing', 'GSAP', 'Lenis', 'Zustand', 'Web Audio API', 'JavaScript', 'CSS3'],
       desc: 'Interactive 3D story about a yellow gold watch inspired by the Rolex Oyster Perpetual, taken apart piece by piece and reassembled as you scroll. One camera travels through nine chapters covering the dial, crown, bracelet and running movement, with the watch, the room and every texture generated in code. Unofficial design concept, not affiliated with, sponsored by or endorsed by Rolex.',
@@ -3113,6 +3141,87 @@
     preload(gIndex + 1); preload(gIndex - 1);
   }
 
+  /* Colour chart of each UI/UX project, main colour last (it sits on top of the fan) */
+  const UX_PALETTE = {
+    mendwell: 'f3f1fa 1b1838 5e5a7a c62828 f2a93b 2e9e6a e7e4fa 5a4fcf',
+    clausewise: 'fbfaf7 14171f 5d6270 b3261e 9a6700 1e7d4f ffe58a 2346d8',
+    plinth: 'faf8f4 222222 6e6a63 d8d4cc f1e3e3 aa805a 844635 7a1f2b',
+    qaylula: 'ffffff f2f2ee 111111 6a6a66 e4002b ff8a00 0072ce ffd400',
+    hearthline: 'fffdf8 2b1d27 6b5a64 b3261e fcefc7 8fa98f 3e5c3e 5b2a4c',
+    wayline: 'f6f5f2 c9c6be 9a988f 5e5d58 1a1a18 d9a400 3f8f5a ff5a1f',
+    saqia: 'fbf6ec efe4cf e3d3b4 1e1a14 a0522d c9a227 4f6b2d 1f5673',
+    qirsh: 'fff8ee e8dcc8 cfe5d6 5f6e66 2f5a4b f2b84b e2603c 0e3b2e',
+    pulsegrid: 'eef1f4 8ea3b8 55687c 3b6fd8 d64545 e3a21a 1a9e8f 0f2a44',
+    autichef: 'ffffff 323232 a1a1a1 fbf2c3 edb11b d4535a d6c8ff 4218d1',
+    chatbot: 'ffffff f4f4f4 1c1b1d 666666 969698 eee8f6 d5caea b29cdc',
+    newsai360: 'f8fafe 0b0b15 1d1f2e 8a8b95 875cf3 5673f2 3a93f7 08c9ff',
+    stockmind: 'f5f9ff 0b0b15 1d2331 595b66 a0a3ae 27130a 012b1b 4a9eff',
+    tiktokai: 'ffffff 111111 5a5a59 0e2841 a54400 00ff87 077ffa ff0280',
+    apple: 'fbfeff 000000 141414 4c4d4d 7c7d7d 1a928d 5755da 155ec7',
+    optitrend: 'fefefe f4e1f4 4d404d e6e1f3 ffa7b8 ff6f70 afe6d3 8bd0eb',
+    photostudio: '545454 2a2a2a 0067ff 00689a 01d5ab 028a7c ff6a38 e91d62',
+    poteria: 'fdfdfb f8f7f3 f3e4bb ffe0ae c3a57c 7d7267 d26716 8b4313',
+    skytunisia: 'fdfdfd faeff3 939495 1f2836 ffc8c5 c66870 b72528 d51a1c',
+    devscape: 'ffffff eff2f5 a3a6aa 797d86 fef2c5 e7c17b 0fb780 111a26',
+    psychrono: 'f7fafe a1acbe 324154 1e293b 0f172a 090f1b 6567f2 8b5cf6',
+    kinetic: 'd4d4dc 51555a 1a1b20 0d0e13 ff5102 591ac1 bbe902 00f1fe',
+    curapet: 'ffffff f3f3ff a3a4ab 595b64 b71b1a e2ecf1 86f2c3 006a61',
+    audiobuck: 'f8f8f8 959594 454444 000101 310a00 622601 e2b051 fe5c27',
+    electromotion: 'ebf5f7 7d7f7e 3f4d50 0a0a0a 023640 04555d 73bac3 01d9f3',
+    aether: 'ffffff 80868a 191919 000000 733413 f1c39a 344f58 092a33',
+    intellitools: 'ffffff e8ebed 96999d 42454b 1c1e27 fdf9c4 dee0ff 6265f2',
+    revmoto: 'ffffff e8eaec abadb0 71757b 4d5058 1c1d21 324f99 2d3444',
+    connectpro: 'ffffff e6e8ec d1d4d9 94999d 6e89a1 405b73 1a2842 2e5e8c',
+    caronsale: 'afbad2 455a7a 323956 151a2c 080a11 00114d 0a0e27 2e5bff',
+    mindorbit: 'f9ffff 2d2d33 0d0d14 151f3a ff6a32 01fe87 421acf 01d5ff',
+    cruzroja: 'c4d2e0 bcc4c2 81c9e2 350503 96080e c44c57 f73f5b e43e3e',
+    realestate: 'f2e0c5 aa9480 5a4b35 101310 666620 9db2ca 023769 016ea5',
+  };
+
+  const fanBox = $('#m-fan'), fanStatus = $('#m-fan-status');
+  function renderFan(p) {
+    const colours = (p.design && UX_PALETTE[p.id] || '').split(' ').filter(Boolean).map(c => '#' + c.toUpperCase());
+    $('#m-fan-wrap').hidden = !colours.length;
+    fanStatus.textContent = '';
+    if (!colours.length) { fanBox.innerHTML = ''; return; }
+    const last = colours.length - 1;
+    // Every card is drawn upright around the rivet at 0,0, then rotated into place
+    fanBox.innerHTML = `<svg class="fan-deck is-closed" viewBox="-480 -668 960 750" aria-hidden="true">
+      <defs><radialGradient id="fan-rivet" cx=".36" cy=".3" r=".75"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#d9c9b4"/><stop offset="1" stop-color="#8d7a63"/></radialGradient>
+      <filter id="fan-shadow" x="-30%" y="-10%" width="160%" height="120%"><feDropShadow dx="-5" dy="5" stdDeviation="7" flood-color="#000" flood-opacity=".28"/></filter></defs>
+      ${colours.map((c, i) => `<g class="fan-card" data-c="${i}" style="--a:${(-40 + 80 * i / last).toFixed(2)}deg;--i:${i}"><g filter="url(#fan-shadow)"><rect class="fan-paper" x="-64" y="-630" width="128" height="690" rx="20"/><rect class="fan-ink" x="-54" y="-620" width="108" height="510" rx="13" fill="${c}"/>${i === last ? '<path d="M-46-76H46" stroke="#cfcac0" stroke-width="3" stroke-linecap="round"/><circle r="21" fill="url(#fan-rivet)"/>' : ''}</g></g>`).join('')}
+    </svg><div class="fan-codes">${colours.map((c, i) => `<button type="button" data-c="${i}" data-hex="${c}" style="--sw:${c}" aria-label="Copy colour ${c}"><i></i><span>${c}</span></button>`).join('')}</div>`;
+    const deck = fanBox.firstElementChild;
+    deck.getBoundingClientRect();
+    setTimeout(() => deck.classList.remove('is-closed'), reduceMotion ? 0 : 180);
+  }
+  function markFan(i) { $$('[data-c]', fanBox).forEach(el => el.classList.toggle('is-on', el.dataset.c === i)); }
+  async function copyHex(hex) {
+    try { await navigator.clipboard.writeText(hex); return true; } catch (e) { /* older browsers: use a temporary field */ }
+    const t = document.createElement('textarea'), back = document.activeElement;
+    t.value = hex; t.style.cssText = 'position:fixed;opacity:0'; modal.append(t); t.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { /* copying is blocked */ }
+    t.remove(); if (back) back.focus({ preventScroll: true });
+    return ok;
+  }
+  const fanHit = e => { const el = e.target.closest('[data-c]'); return el ? el.dataset.c : null; };
+  fanBox.addEventListener('pointerover', e => markFan(fanHit(e)));
+  fanBox.addEventListener('pointerleave', () => markFan(null));
+  fanBox.addEventListener('focusin', e => markFan(fanHit(e)));
+  fanBox.addEventListener('focusout', () => markFan(null));
+  fanBox.addEventListener('click', async e => {
+    const i = fanHit(e);
+    if (i === null) return;
+    markFan(i);
+    const btn = $(`.fan-codes [data-c="${i}"]`, fanBox), label = btn.lastElementChild, hex = btn.dataset.hex;
+    const ok = await copyHex(hex);
+    label.textContent = ok ? 'Copied' : hex;
+    fanStatus.textContent = ok ? `${hex} copied` : `Copying is blocked, the code is ${hex}`;
+    clearTimeout(btn._t);
+    btn._t = setTimeout(() => { label.textContent = hex; }, 1200);
+  });
+
   function openProject(id, fromHash) {
     const p = PROJECTS.find(x => x.id === id);
     if (!p) return;
@@ -3131,6 +3240,7 @@
       + (p.featured ? `<span class="badge is-featured">${icon('i-star')}Featured</span>` : '');
     $('#m-title').textContent = p.title;
     $('#m-desc').textContent = p.desc;
+    renderFan(p);
     const feats = p.features || [];
     $('#m-feat-wrap').hidden = !feats.length;
     $('#m-feat-wrap h4 span').textContent = isUx ? 'Design highlights' : 'Key features';
