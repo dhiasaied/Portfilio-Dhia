@@ -814,7 +814,7 @@
           <span class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Available for remote work</span>
           <h1 class="name-reveal" id="hero-name" aria-label="Dhia Eddine Saied"><span class="nr-line">DHIA EDDINE</span> <span class="nr-line grad">SAIED</span><span class="nr-beam" aria-hidden="true"></span></h1>
           <p class="hero-role reveal" style="--d:.16s">Full Stack Developer <span class="sep" aria-hidden="true"></span> UI/UX Designer</p>
-          <p class="hero-lede reveal" style="--d:.24s">I design in Figma and ship with Angular, React, Symfony, Node.js and Flutter, creating scalable web and mobile products with clean code and interfaces people enjoy using.</p>
+          <p class="hero-lede reveal" style="--d:.24s">Great software proves itself on its busiest day. I build complete digital products with solid business logic, seamless integrations and well-organised data that stays steady as traffic climbs. Rigorous testing and careful maintenance protect your investment for years.</p>
           <div class="hero-actions reveal" style="--d:.32s">
             <a class="btn btn-primary" href="#projects">Explore projects <svg><use href="#i-arrow"/></svg></a>
             <a class="btn btn-ghost" href="#contact">Let's talk</a>
@@ -1192,6 +1192,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    palettix: { post: '', images: 1, source: 'upload' },
     mimoramundo: { post: '', images: 6, source: 'upload' },
     drawlias: { post: '', images: 6, source: 'upload' },
     rolex: { post: '', images: 9, source: 'upload' },
@@ -1277,6 +1278,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'palettix', title: 'Palettix', repo: 'Palettix', logic: 'JavaScript', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['JavaScript', 'Three.js', 'GLSL', 'HTML5', 'CSS3', 'esbuild', 'TopoJSON', 'Python', 'NumPy', 'SciPy', 'OpenCV', 'Playwright'],
+      desc: 'Collection of eight working interface concepts, opened from a 3D artist\'s paint palette where every spoonful of paint leads to one product. Each is designed as if for a different company, with its own identity, layout and purpose, from sign language medical visits to human approval of AI agents. The site is fully static and runs on fictional sample data in the browser.',
+      features: ['3D paint palette home page with eight glossy paints that rise on hover or keyboard focus, and a paint flood transition into the chosen product', 'Handspoke for medical visits in sign language, with a 3D body map, and Craquel for painting condition reports, with a movable lamp over painted relief', 'Holdpoint for approving what AI agents want to pay, delete or send, and Promptside for calling a live show with playable cues and a 3D stage preview', 'Candlelist for the paperwork after a death, and Reluma for restoring power to a 3D island one safe step at a time', 'Afterlabel, a digital passport for a jacket that separates into 3D pattern pieces, and Closepass for decisions about satellites that pass too close', 'Keyboard control for key interactions, reduced motion support and a product list that also serves browsers without WebGL', '3D scenes that draw a frame only when something moves, one script per page, and layouts checked from 1440 down to 360 pixels wide'] },
     { id: 'mimoramundo', title: 'MimoraMundo', repo: 'MimoraMundo', cats: ['web', '3d'], updated: '2026-12', featured: true,
       video: 'assets/projects/videos/mimoramundo.mp4',
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'React Router', 'GLSL', 'Web Audio API', 'JavaScript', 'CSS3', 'Python'],
@@ -2927,7 +2932,7 @@
   ];
   function stackline(p) {
     const parts = LAYERS.map(([label, names]) => {
-      const hit = names.map(n => p.tech.find(x => isTech(x, n))).find(Boolean);
+      const hit = (label === 'Logic' && p.logic) || names.map(n => p.tech.find(x => isTech(x, n))).find(Boolean);
       return hit ? `<span class="layer"><small>${label}</small><b>${esc(hit)}</b></span>` : '';
     }).filter(Boolean);
     return parts.length ? `<div class="stackline" aria-label="Architecture">${parts.join(`<span class="arrow" aria-hidden="true">${icon('i-right')}</span>`)}</div>` : '';
