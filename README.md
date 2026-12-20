@@ -19,6 +19,7 @@ A single-page portfolio that brings full-stack development and UI/UX design toge
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [Configuration](#configuration)
+- [Screenshots & Preview](#screenshots--preview)
 - [Video Presentation](#video-presentation)
 - [Performance & Optimization](#performance--optimization)
 - [Responsive Design](#responsive-design)
@@ -149,6 +150,7 @@ Portfilio-Dhia/
 ├── index.html                  # Markup, styles, scripts, and project data
 ├── README.md
 ├── assets/
+│   ├── portfolio-preview.webp  # README screenshot
 │   ├── linkedin/               # UI/UX case study visuals
 │   ├── logos/                  # Technology logos
 │   └── projects/               # Development project screenshots
@@ -189,6 +191,10 @@ myproject: { source: 'upload', images: 3 },
 ```
 
 If you reuse this project, replace the Web3Forms access key with your own so that messages reach your inbox.
+
+## Screenshots & Preview
+
+![Home page of the Dhia Eddine Saied portfolio with the 3D workspace](assets/portfolio-preview.webp)
 
 ## Video Presentation
 
@@ -241,7 +247,7 @@ The following ideas are possible next steps and are not yet implemented:
 - Add a French version of the site.
 - Add a Content Security Policy and integrity checks for third-party scripts.
 - Replace the remaining concept covers with real project screenshots.
-- Add a screenshot and a short video presentation of the portfolio.
+- Add a short video presentation of the portfolio.
 
 ## Author
 
