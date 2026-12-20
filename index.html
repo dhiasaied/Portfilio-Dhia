@@ -1192,6 +1192,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    dixplex: { post: '', images: 1, source: 'upload' },
     palettix: { post: '', images: 1, source: 'upload' },
     mimoramundo: { post: '', images: 6, source: 'upload' },
     drawlias: { post: '', images: 6, source: 'upload' },
@@ -1278,6 +1279,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'dixplex', title: 'Dixplex', repo: 'Dixplex', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['JavaScript', 'Three.js', 'HTML5', 'CSS3', 'WebGL', 'esbuild', 'Web Audio API', 'Speech Synthesis API', 'Canvas', 'SVG', 'Playwright'],
+      desc: 'Collection of ten interactive UI/UX product concepts, each designed for a different group of people and each with its own palette, typefaces, layout and navigation. The home page presents them as one sheet of paper folded ten times, and every panel opens a working interface with several views. A static site with no server or account, where all names and data are invented.',
+      features: ['Graftline for planning the journey of a donated heart around the minutes left to spare, and Quayshift for showing every consequence of moving a late ship', 'Halfword for helping adults with aphasia find a missing word, and Underfoot for rehearsing a station route with touch, sound and floor texture', 'Wingnote for pinning unfinished work on a 3D aircraft, and Whumpf for planning avalanche-aware routes on 3D terrain', 'Noonmark for finding when and where a video was filmed from shadows and rooflines, and Flapline for fitting dubbed lines to a 3D mouth', 'Dhifaf, a design system where Arabic and Latin scripts are drawn as equals, and Markwell, a one question at a time ballot with a printed paper to check', 'Keyboard-controlled 3D views with the same information in ordinary HTML, screen reader announcements, reduced motion and right to left support', '3D scenes that draw only when something changes, with every view checked automatically at 1440, 820 and 390 pixels wide'] },
     { id: 'palettix', title: 'Palettix', repo: 'Palettix', logic: 'JavaScript', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['JavaScript', 'Three.js', 'GLSL', 'HTML5', 'CSS3', 'esbuild', 'TopoJSON', 'Python', 'NumPy', 'SciPy', 'OpenCV', 'Playwright'],
       desc: 'Collection of eight working interface concepts, opened from a 3D artist\'s paint palette where every spoonful of paint leads to one product. Each is designed as if for a different company, with its own identity, layout and purpose, from sign language medical visits to human approval of AI agents. The site is fully static and runs on fictional sample data in the browser.',
