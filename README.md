@@ -19,7 +19,6 @@ A single-page portfolio that brings full-stack development and UI/UX design toge
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [Configuration](#configuration)
-- [Screenshots & Preview](#screenshots--preview)
 - [Video Presentation](#video-presentation)
 - [Performance & Optimization](#performance--optimization)
 - [Responsive Design](#responsive-design)
@@ -191,26 +190,6 @@ myproject: { source: 'upload', images: 3 },
 
 If you reuse this project, replace the Web3Forms access key with your own so that messages reach your inbox.
 
-## Screenshots & Preview
-
-The images below are a selection of the work presented in the portfolio.
-
-**Development projects**
-
-| ROLEX | EXIST |
-|:---:|:---:|
-| ![ROLEX project](assets/projects/rolex-1.jpg) | ![EXIST project](assets/projects/exist-1.jpg) |
-| **Sofrania** | **Carthago** |
-| ![Sofrania project](assets/projects/sofrania-1.jpg) | ![Carthago project](assets/projects/carthago-1.jpg) |
-
-**UI/UX case studies**
-
-| Wayline OS | Pulsegrid |
-|:---:|:---:|
-| ![Wayline OS case study](assets/linkedin/wayline-1.jpg) | ![Pulsegrid case study](assets/linkedin/pulsegrid-1.jpg) |
-
-The repository does not yet include a screenshot of the portfolio interface itself. To preview it, follow the steps in [Getting Started](#getting-started).
-
 ## Video Presentation
 
 A video presentation of the portfolio itself is not yet available.
@@ -268,15 +247,9 @@ The following ideas are possible next steps and are not yet implemented:
 
 Dhia Eddine Saied - Full Stack Developer and UI/UX Designer
 
-<<<<<<< HEAD
 - GitHub: [@dhiasaied](https://github.com/dhiasaied)
 - LinkedIn: [saied-dhia](https://www.linkedin.com/in/saied-dhia/)
 - TikTok: [@devdhia](https://www.tiktok.com/@devdhia)
-=======
-* GitHub: @dhiasaied
-* LinkedIn: saied-dhia
-* TikTok: @devdhia
->>>>>>> 0741c3d (Premier commit)
 
 ## License
 
