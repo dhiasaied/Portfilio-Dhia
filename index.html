@@ -1194,6 +1194,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    wobblewood: { post: '', images: 4, source: 'upload' },
     karbona: { post: '', images: 5, source: 'upload' },
     kourix: { post: '', images: 6, source: 'upload' },
     motrix: { post: '', images: 6, source: 'upload' },
@@ -1286,6 +1287,11 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'wobblewood', title: 'Wobblewood', repo: 'Wobblewood', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/wobblewood.mp4',
+      tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'React Router', 'Web Speech API', 'JavaScript', 'CSS3'],
+      desc: 'Single-page 3D toy town of 103 playful, educational games for children, with a sensory-friendly Calm Corner designed with autistic children in mind. Visitors arrive on an interactive 3D island with four houses (Arcade, Puzzle, Learning and Calm), each opening a shelf of games that run in the browser with a mouse, a keyboard or a touch screen. It is a ground-up React rebuild of an earlier collection of HTML games, with no accounts or tracking.',
+      features: ['3D island hub with four category houses, an animated camera intro, pointer parallax and hover labels that open each game shelf', 'Game library with category filters, search and 3D-only, calm-friendly and autism-friendly toggles reflected in the URL', 'Play page with sound, restart and fullscreen controls, a how-to-play panel, best scores and related games', 'Calm Corner with 43 autism-friendly games that share one pattern: one task per screen, a read-aloud instruction bar, three difficulty levels, gentle hints and no timers or fail states', 'Arcade, puzzle and learning games covering counting, patterns, shapes, colours, spelling, maths, emotions and daily routines', 'Settings for Calm mode, sound, reduced motion and larger text, plus a Grown-ups corner with a skills map and FAQ for parents and teachers', 'Keyboard, touch pad and swipe controls, visible focus and ARIA labels, with progress kept only in the browser'] },
     { id: 'karbona', title: 'Karbona', repo: 'Karbona', cats: ['desktop'], updated: '2026-12', featured: true,
       tech: ['Python', 'Flask', 'SQLite', 'pywebview', 'JavaScript', 'HTML5', 'CSS3', 'SVG', 'openpyxl', 'ReportLab', 'REST API', 'unittest'],
       desc: 'Offline desktop platform that helps Tunisian companies measure, reduce and report their carbon footprint. It brings together a corporate carbon inventory, product footprints, supplier engagement, reduction trajectories, ESG reporting, health and safety tracking and in-app training in one tool. A local Flask server runs a single-page interface inside a native window, all data stays in one SQLite file, and a fictional textile group is seeded as demo data.',
