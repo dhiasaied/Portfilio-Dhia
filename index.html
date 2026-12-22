@@ -1194,6 +1194,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    apivox: { post: '', images: 4, source: 'upload' },
     wobblewood: { post: '', images: 4, source: 'upload' },
     karbona: { post: '', images: 5, source: 'upload' },
     kourix: { post: '', images: 6, source: 'upload' },
@@ -1287,6 +1288,11 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'apivox', title: 'APIVOX', repo: 'APIVOX', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      video: 'assets/projects/videos/apivox.mp4',
+      tech: ['PHP 8.2', 'Symfony 7.4', 'Twig', 'Symfony HttpClient', 'AssetMapper', 'Three.js', 'GSAP', 'Lenis', 'JavaScript', 'CSS3', 'REST API', 'PHPUnit'],
+      desc: 'Immersive 3D API marketplace to discover, test and connect to APIs from a single hub. Visitors scroll through a studio-lit scene of a central gateway, twelve category spheres in orbit, server racks and a developer laptop, then search a catalogue of 116 APIs with 153 endpoints. Every endpoint answers for real through the APIVOX gateway: 86 live public providers such as Open-Meteo, REST Countries and Wikipedia, plus 30 fictional sandbox APIs computed locally, with all prices in Tunisian dinars.',
+      features: ['Scroll-driven 3D landing with GSAP camera choreography through the explore orbit, trending racks, how-it-works pipeline, live demo and pricing', 'Clickable category spheres with floating labels and tooltips that open the matching shelf of the hub', 'Hub with full-text search, filters for category, source, pricing, auth, HTTPS and CORS, sorting and shareable URLs, also rendered on the server', 'Playground on every API page with a generated parameter form, snippets in cURL, JavaScript, Python and PHP, and a response viewer with timing, cache state and headers', 'Gateway that proxies live providers with Symfony HttpClient and caching, and runs 35 sandbox handlers such as IBAN checks, currency conversion and loan schedules', 'Plans and instant test keys priced in Tunisian dinars, with TND quotes added to crypto and exchange-rate answers', 'Strict monochrome design with PBR studio lighting, accessible tabs and focus, reduced motion support and a page that works without WebGL'] },
     { id: 'wobblewood', title: 'Wobblewood', repo: 'Wobblewood', cats: ['web', '3d'], updated: '2026-12', featured: true,
       video: 'assets/projects/videos/wobblewood.mp4',
       tech: ['React 18', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'React Router', 'Web Speech API', 'JavaScript', 'CSS3'],
