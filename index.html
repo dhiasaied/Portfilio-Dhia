@@ -1194,6 +1194,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    karbona: { post: '', images: 5, source: 'upload' },
     kourix: { post: '', images: 6, source: 'upload' },
     motrix: { post: '', images: 6, source: 'upload' },
     sockora: { post: '', images: 2, source: 'upload' },
@@ -1285,6 +1286,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'karbona', title: 'Karbona', repo: 'Karbona', cats: ['desktop'], updated: '2026-12', featured: true,
+      tech: ['Python', 'Flask', 'SQLite', 'pywebview', 'JavaScript', 'HTML5', 'CSS3', 'SVG', 'openpyxl', 'ReportLab', 'REST API', 'unittest'],
+      desc: 'Offline desktop platform that helps Tunisian companies measure, reduce and report their carbon footprint. It brings together a corporate carbon inventory, product footprints, supplier engagement, reduction trajectories, ESG reporting, health and safety tracking and in-app training in one tool. A local Flask server runs a single-page interface inside a native window, all data stays in one SQLite file, and a fictional textile group is seeded as demo data.',
+      features: ['Corporate carbon inventory with 25 emission posts mapped to ISO 14064-1 / BEGES and GHG Protocol scopes 1 to 3, uncertainty, group consolidation and a draft to locked review workflow', 'Data collection campaigns, CSV, accounting ledger and payroll imports, plus REST API tokens for other software', 'Rule-based perimeter assistant that turns a plain-language company description into sites, emission posts and a collection campaign', 'Product life-cycle footprints over five stages with multi-criteria indicators, hotspots, eco-design variants, EPD PDFs and CBAM calculation', 'Supplier engagement, SBTi-checked reduction targets, action plans and a marginal abatement cost curve with capex, NPV and payback', 'ESG reporting with double materiality, CSRD ESRS E1, VSME and EcoVadis, and 18 framework exports in JSON, CSV, XLSX and PDF', 'HSE register, academy, regulatory watch, four user roles and an append-only audit trail, all running offline'] },
     { id: 'kourix', title: 'KOURIX', repo: 'KOURIX', cats: ['web', '3d'], updated: '2026-12', featured: true,
       video: 'assets/projects/videos/kourix.mp4',
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'React Postprocessing', 'GSAP', 'Lenis', 'Zustand', 'JavaScript', 'CSS3'],
