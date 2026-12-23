@@ -1194,6 +1194,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    constellobe: { post: '', images: 1, source: 'upload' },
+    molarium: { post: '', images: 10, source: 'upload' },
     footora: { post: '', images: 10, source: 'upload' },
     wardlight: { post: '', images: 15, source: 'upload' },
     driftix: { post: '', images: 6, source: 'upload' },
@@ -1297,6 +1299,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'constellobe', title: 'Constellobe', repo: 'Constellobe', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'SharedPreferences', 'CustomPainter', 'Three.js', 'Playwright', 'flutter_test'],
+      desc: 'Flutter jewelry app for composing a constellation of earrings ("Jewelry for every place on your ear"). An illustrated portrait shows four places to wear a piece: choose one, see it worn, watch the total update and move the whole stack into a gift box in one tap. Around the builder there is a full shopping flow with a filterable range, pieces that turn in 3D, saved looks, checkout and order tracking, for Android, iOS and the web. The app runs entirely on the device, with no backend, account or online payment.',
+      features: ['Ear builder with four places and 13 designs, a running total, undo, a surprise stack and tap-to-select on the portrait', 'Worn preview in which pieces settle into place, hoops and drops sway, and a complete ear is joined up as a constellation', 'Portrait to match the wearer, with three hairstyles, seven hair colours and six skin tones', '3D turntable for every piece, in polished silver, gold vermeil and smoked silver', 'Gift box that fills up, with quantities, free-shipping progress, a validated delivery form and order history', 'Style studio with eight palettes and a colour mixer that recolours the whole app while keeping text readable', 'Layered architecture with unit, widget and layout tests, screen-reader labels, text scaling and reduced motion support'] },
+    { id: 'molarium', title: 'Molarium', repo: 'Molarium', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['PHP 8.2', 'Symfony 7.4', 'Twig', 'AssetMapper', 'Three.js', 'GLSL', 'GSAP', 'Lenis', 'JavaScript', 'CSS3', 'REST API', 'PHPUnit'],
+      desc: 'Interactive 3D platform for dental education ("Learn teeth from the inside") that teaches how teeth work, how to look after them and what happens during common treatments. Four courses hold fifteen short lessons, each with a 3D model that moves through its stages, a short text with its sources and three questions. Around them are a tooth atlas, a check-up, a glossary, a progress page and a calendar for live sessions. Every 3D object is real-time geometry made for the project. It is a concept project and does not replace advice from a dentist.',
+      features: ['Scroll-driven home page where a molar under a glass dome opens to show its four layers, then is scanned and placed in a smile', 'Fifteen lessons with a model to turn by dragging, a slider with named stages, sources and three explained questions', 'Clickable tooth atlas of 32 adult and 20 baby teeth, each with its model, number, job, usual age and roots', 'Ten-question check-up drawn from a pool of 45, with links to the lessons worth reading again', 'Progress page where every finished lesson fills a tooth and wrong answers come back for review', 'Live session booking that only offers times the server reports as free, plus a glossary of 28 terms and site-wide search', 'One WebGL canvas shared by every model on a page, no database or front-end build step, keyboard control and reduced motion support'] },
     { id: 'footora', title: 'FOOTORA', repo: 'FOOTORA', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Zustand', 'TopoJSON', 'Web Audio API', 'JavaScript', 'SVG', 'CSS3', 'Playwright'],
       desc: 'Interactive 3D journey through the history of the men\'s World Cup, from 1930 to 2026, now presented on the site as EVERYFOUR. All 23 tournaments are told in the order they were played, with their hosts, champions, finals, leading players, historic moments and match balls, supported by illustrated posters, 3D scenes and a quiz. It also includes the album, a 3D football scrapbook that was the first version of the project, inspired by one shared on LinkedIn. The artwork is original, and the project is independent, with no link to FIFA, any federation, club or player.',
