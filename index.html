@@ -1194,6 +1194,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    footora: { post: '', images: 10, source: 'upload' },
     wardlight: { post: '', images: 15, source: 'upload' },
     driftix: { post: '', images: 6, source: 'upload' },
     queryflow: { post: '', images: 6, source: 'upload' },
@@ -1296,6 +1297,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'footora', title: 'FOOTORA', repo: 'FOOTORA', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Zustand', 'TopoJSON', 'Web Audio API', 'JavaScript', 'SVG', 'CSS3', 'Playwright'],
+      desc: 'Interactive 3D journey through the history of the men\'s World Cup, from 1930 to 2026, now presented on the site as EVERYFOUR. All 23 tournaments are told in the order they were played, with their hosts, champions, finals, leading players, historic moments and match balls, supported by illustrated posters, 3D scenes and a quiz. It also includes the album, a 3D football scrapbook that was the first version of the project, inspired by one shared on LinkedIn. The artwork is original, and the project is independent, with no link to FIFA, any federation, club or player.',
+      features: ['3D touchline home page with one poster board per edition, to drag along or open by year', 'A page for each tournament with the final, the story, key figures, a 3D match ball, moments and players', 'Champions as 3D blocks for the eight winning countries, with every final and the leading goalscorers', '32 players with search and period filter, and a timeline of 40 goals, matches, shocks and milestones', '3D globe on which the ball travels from one host country to the next', 'Quiz of ten random questions, each answer explained and linked to further reading, with the best score saved', '3D scrapbook with curling pages, items to lift and turn, and a decorate mode with stickers, pen, notes and undo'] },
     { id: 'wardlight', title: 'Wardlight', repo: 'Wardlight', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite', 'React Router', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'Web Speech API', 'Service Worker', 'JavaScript', 'CSS3'],
       desc: 'Interactive 3D training house for people who care for dependent persons in residences, day centres and at home. Each room of a cutaway house is a course, each lesson pairs a short reading with a hands-on 3D lab, and every finished lesson makes a lamp shine brighter. Five core courses lead to a final exam that lights the lantern on the roof, and a second house adds eight optional courses. It is a learning tool: its certificates are not an accredited qualification, and learner records stay in the browser.',
