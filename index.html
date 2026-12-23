@@ -1194,6 +1194,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    wardlight: { post: '', images: 15, source: 'upload' },
     driftix: { post: '', images: 6, source: 'upload' },
     queryflow: { post: '', images: 6, source: 'upload' },
     parknex: { post: '', images: 6, source: 'upload' },
@@ -1295,6 +1296,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'wardlight', title: 'Wardlight', repo: 'Wardlight', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite', 'React Router', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'Web Speech API', 'Service Worker', 'JavaScript', 'CSS3'],
+      desc: 'Interactive 3D training house for people who care for dependent persons in residences, day centres and at home. Each room of a cutaway house is a course, each lesson pairs a short reading with a hands-on 3D lab, and every finished lesson makes a lamp shine brighter. Five core courses lead to a final exam that lights the lantern on the roof, and a second house adds eight optional courses. It is a learning tool: its certificates are not an accredited qualification, and learner records stay in the browser.',
+      features: ['Thirteen courses and 45 lessons, each divided into Read, Practise and Check, with seven learning paths', 'Fifteen kinds of 3D lab, including a CPR trainer, vital signs monitor, adjustable bed, hazard check and fire evacuation', 'Course assessments, a timed final exam and certificates to download as PNG or print', 'Practice with a simulated working day, four branching stories with 20 endings, a daily case and spaced review of missed questions', 'Toolbox with emergency reflex cards, care checklists, turning timer, fluid balance, handover templates and a communication board that speaks', 'Personal 3D house that follows real progress, with a skills review, logbook, planner, grades and notes', 'Interface in English, French, Spanish, Italian and right-to-left Arabic, with read-aloud, high contrast, calm motion and offline use'] },
     { id: 'driftix', title: 'DRIFTIX', repo: 'DRIFTIX', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite', 'Three.js', 'React Three Fiber', 'Drei', 'React Postprocessing', 'GSAP', 'Lenis', 'Zustand', 'Web Audio API', 'JavaScript', 'CSS3'],
       desc: 'Cardboard kart racing game that runs in the browser. Eight karts race over corrugated roads, bridges and vertical loops on a giant craft workbench, between foam blocks, paper trees and oversized stationery. A scroll-driven landing page travels through the workshop, then leads into a complete racing game in the same 3D scene, with drifting, computer opponents, items and a full race HUD. Models, textures, tracks and sounds are all created in code, and the visual direction was inspired by a cardboard racing game shared by David Ronai.',
