@@ -51,7 +51,7 @@ The site is written in plain HTML, CSS, and JavaScript, with no framework, packa
 | Area | Description |
 |------|-------------|
 | Preloader | Progress based on real milestones (page, fonts, 3D scene, full load), limited to about seven seconds if a resource is slow. |
-| 3D hero | Isometric developer workspace built with Three.js. Objects such as the monitor, bookshelf, and phone show tooltips and link to sections of the page. |
+| 3D hero | Isometric night workspace built with Three.js. The screen, graphics tablet, notebook, shelf, and `</Dhia>` neon light up on hover, then open in close-up with a short animation (click, tap, or Tab and Enter; Escape or the arrow goes back). |
 | About | Profile summary, areas of focus, location, availability, and spoken languages. |
 | Skills | 57 technologies and tools in 9 categories, with tabs that highlight one category at a time. |
 | Development projects | Live search, platform filters, technology filters, and a "Show more projects" button that reveals results in batches. |
@@ -220,7 +220,7 @@ The layout adapts from large desktop screens to small phones. The main breakpoin
 | `640px` | Project, design, and service grids become a single column |
 | `600px` and `520px` | Spacing, forms, and buttons are refined for phones |
 
-The 3D camera is reframed for each screen format. On touch devices, orbit controls are disabled so that page scrolling remains natural.
+The 3D camera is reframed for each screen format. On phones, the distance and aim are computed so that the desk, screen, shelf, and neon fill the free part of the picture, upright or sideways. One finger turns the room, two fingers zoom, and a short tap opens an object; the page scrolls from the text. If WebGL is missing or lost, a still drawing of the room replaces the scene.
 
 ## Security
 
