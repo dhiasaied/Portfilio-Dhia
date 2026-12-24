@@ -1194,6 +1194,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    javaprojects: { post: '', images: 15, source: 'upload' },
+    iconary: { post: '', images: 10, source: 'upload' },
     uicelium: { post: '', images: 10, source: 'upload' },
     fluxbloom: { post: '', images: 1, source: 'upload' },
     editorclip: { post: '', images: 10, source: 'upload' },
@@ -1308,6 +1310,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'javaprojects', title: 'Java-Projects', repo: 'Java-Projects', cats: ['desktop'], updated: '2026-12', featured: true,
+      tech: ['Java 17', 'JavaFX 21', 'CSS', 'Maven', 'JUnit 5', 'FXML', 'SQLite', 'Java Sound API'],
+      desc: 'Collection of 14 independent JavaFX desktop applications for productivity, finance, design, writing, learning and leisure: Unit Converter, Loan Planner, Password Generator, Contrast Checker, Kanban Board, Habit Tracker, Focus Timer, Sorting Visualizer, Sudoku, Markdown Editor, Invoice Maker, Morse Trainer, Typing Trainer and Book Library. Each one is a complete Maven project with a clear purpose, a tested core and its own visual identity, and all of them work offline once their dependencies have been downloaded.',
+      features: ['Productivity: task board with a work-in-progress limit, habit streaks, and focus sessions set on a draggable dial', 'Finance: loan schedules with CSV export, and invoices with several VAT rates, discount and stamp duty on a live A4 page', 'Design and security: WCAG 2 contrast checks, and secure passwords and passphrases with an entropy estimate', 'Writing and reading: Markdown editor with live native preview and HTML export, and a searchable book collection on a drawn shelf', 'Learning: sorting algorithms compared side by side, Morse playback and decoding, and a typing error map for QWERTY and AZERTY', 'Leisure: Sudoku puzzles with exactly one solution, three levels, notes, hints and undo', 'Calculations and rules kept separate from the interface and verified by 91 unit tests'] },
+    { id: 'iconary', title: 'Iconary', repo: 'Iconary', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['Angular 22', 'TypeScript', 'Vite 8', 'Analog', 'Three.js', 'Angular Three', 'GSAP', 'Lenis', 'Earcut', 'Web Workers', 'RxJS', 'HTML5', 'CSS3'],
+      desc: 'Interactive 3D icon library ("An icon library you can touch"). Each of its 64 original icons is drawn once as a flat shape and made in eight 3D materials, such as stitched thread, inflated foil, cut card, glazed tiles and enamel. Icons can be searched, recoloured, turned around and downloaded as SVG, PNG or a 3D model, and visitors can draw or import their own. The layout and mood are inspired by the Font Awesome icons page, while the icons, 3D models, code and texts are original, and the project is not affiliated with Font Awesome.',
+      features: ['64 icons in eight categories, each available in eight packs: Block, Cube, Papercut, Mosaic, Balloon, Wire, Stitch and Enamel', 'Live search by name, category and subject, with matching icons that glide to their new place', 'Pack switching that turns every icon over and brings it back in the new material', 'Workshop to turn an icon and change its pack, colours and thickness, with export to SVG, transparent PNG and GLB', 'Drawing pad on a 16 × 16 grid, plus SVG and PNG import, that turn your own shapes into 3D icons', 'Personal kit of up to 24 designs saved in the browser and downloadable as one SVG sprite', '3D geometry built in web workers, with keyboard access, reduced motion support and flat SVG icons when WebGL is missing'] },
     { id: 'uicelium', title: 'UIcelium', repo: 'UIcelium', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'Drei', 'GSAP', 'Lenis', 'Zustand', 'JavaScript', 'HTML5', 'CSS3'],
       desc: 'Living 3D library of UI elements in which twelve HTML and CSS components grow as fungi on a field of dark tiles, joined underneath by one shared network. Every fungus is a UI element: a fairy ring is the loader, elf cups are the radio buttons and a veiled lady is the reveal card. Press one and it behaves like the element it stands for, or open it to get the working component, controls to restyle it and the code to copy. The project is inspired by the atmosphere of Uiverse, while the concept, 3D models, textures, components and code are original.',
