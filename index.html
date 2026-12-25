@@ -961,7 +961,7 @@
     </div>
     <!-- Keyboard access to the 3D objects: no visible label, the object itself lights up -->
     <div class="scene-keys" id="scene-keys" role="group" aria-label="3D workspace: Enter to look closer, arrow keys to turn the room">
-      <button type="button" aria-label="Look closer at the screen"></button><button type="button" aria-label="Look closer at the graphics tablet"></button><button type="button" aria-label="Look closer at the notebook"></button><button type="button" aria-label="Look closer at the neon sign"></button><button type="button" aria-label="Look closer at the mobile phone"></button>
+      <button type="button" aria-label="Look closer at the screen"></button><button type="button" aria-label="Look closer at the graphics tablet"></button><button type="button" aria-label="Look closer at the notebook"></button><button type="button" aria-label="Look closer at the mobile phone"></button>
     </div>
     <button type="button" class="scene-back" id="scene-back" aria-label="Back to the whole room"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5.5 4.5 12l6.5 6.5"/></svg></button>
     <!-- Screen of the phone in its close-up: the GitHub projects. The 3D scene lays it over the glass -->
@@ -2539,7 +2539,6 @@
 
   // Ignition: each letter stutters briefly, then holds steady
   let neonStart = Infinity;
-  function igniteNeon() { neonStart = simTime; }
   function neonLevel(t, i) {
     t -= i * 0.13;
     if (t < 0) return 0;
@@ -3505,7 +3504,6 @@
     'Screen': { size: [5.3, 2.5, 0.4], at: [0, MON_Y, 0], dot: [monW / 2, MON_Y + monH / 2, 0.1] },
     'Graphics tablet': { size: [1.9, 0.5, 1.75], at: [-0.05, 0.2, 0.12], dot: [-TAB_W / 2, TAB_H, -TAB_D / 2] },
     'Notebook': { size: [1.75, 0.5, 1.6], at: [0.08, 0.2, 0.12], dot: [0.7, 0.07, 0.49] },
-    'Neon sign': { size: [3.7, 1.9, 0.4], at: [0, 0, 0.15], dot: [1.55, -0.55, 0.1] },
     'Mobile phone': { size: [0.8, 2, 0.75], at: [0, 1, 0.05], dot: [0.27, 1.8, -0.05] }
   };
   const markers = [];
@@ -3554,8 +3552,6 @@
     { at: [0, 0.05, 0], dir: [0.12, 1, 0.62], fit: [2, 1.5] }, () => { penT = 0; });
   registerInteractive(notebookGroup, 'Notebook', { size: [1.55, 0.3, 1.15], at: [0, 0.1, 0] },
     { at: [0, 0.1, 0], dir: [0.12, 1, 0.55], fit: [1.95, 1.5] }, () => { flipFrom = flipTo; flipTo = 1 - flipTo; flipT = 0; });
-  const neonSign = registerInteractive(neonGroup, 'Neon sign', { size: [3.1, 1.1, 0.4], at: [0, 0, 0.15] },
-    { at: [0, 0, 0.1], dir: [-0.12, 0.2, 1], fit: [4, 1.8] }, () => { if (!reduceMotion) igniteNeon(); });
   handset.owner = registerInteractive(handsetGroup, 'Mobile phone', { size: [0.66, 1.9, 0.6], at: [0, 0.95, 0.05] },
     { at: [0, 1.28, 0.02], dir: [0.04, 0.2, 1], fit: [0.52, 1.04] }, () => phoneApp.play());
   handset.owner.tap = () => {}; // once in front of it, taps belong to its screen
@@ -3931,7 +3927,7 @@
     neonGlyphs.forEach((n, i) => {
       n.on = neonLevel(simTime - neonStart, i); level += n.on / neonGlyphs.length;
       n.uniforms.on.value = n.on;
-      n.glowMat.opacity = n.on * (1 + neonSign.glow * 0.25);
+      n.glowMat.opacity = n.on;
     });
     neonLight.intensity = level * 1.1;
 
