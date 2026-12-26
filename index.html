@@ -1342,6 +1342,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    dirtivo: { post: '', images: 1, source: 'upload' },
+    beltora: { post: '', images: 10, source: 'upload' },
     spoola: { post: '', images: 10, source: 'upload' },
     loopfair: { post: '', images: 10, source: 'upload' },
     palvex: { post: '', images: 10, source: 'upload' },
@@ -1473,6 +1475,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'dirtivo', title: 'Dirtivo', repo: 'Dirtivo', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'go_router', 'SharedPreferences', 'CustomPainter', 'url_launcher', 'flutter_test'],
+      desc: 'Used powersports showroom app where every vehicle stands in its own numbered bay. Riders can browse motorcycles, ATVs and UTVs, read the inspection notes on each vehicle, compare models, estimate monthly payments, value a trade-in, book a visit and request an order. The structure follows a used powersports dealer site, while the name, colours, vehicles, makes, texts and drawings are original. This is a demonstration: stock and reviews are samples, finance and trade-in figures are estimates, and orders, visits and messages stay on the device until a dealer server is connected.',
+      features: ['Home screen where the deals drive through the bay, with wheels that turn with the distance', 'Search by make, model or bay number, with type, make, price, year and mileage filters and six sort orders', 'Interactive vehicle view: drag to roll it, tap for the lights, tap a mark to zoom to the inspection note', 'Loan and lease to own calculator, plus a pre-approval estimate that sets a shop budget', 'Trade-in estimate that moves with each answer and comes off the cart', 'Cart with extras, delivery by distance, trade-in and tax, ending in an order request with a code', 'Garage with saved vehicles, visits, order requests and offers', 'Colour studio that recolours the whole app live from three colours and corrects pairs that would be hard to read'] },
+    { id: 'beltora', title: 'Beltora', repo: 'Beltora', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GSAP', 'Drei', 'Lenis', 'Zustand', 'JavaScript', 'HTML5', 'CSS3'],
+      desc: 'Interactive 3D department store set inside a working sorting hall. Instead of browsing a grid, visitors scroll along one conveyor belt that carries 24 products through six departments, pick an item up, turn it round and watch a suction arm pack it into an open carton. The carton rides on a small robot, then is sealed, labelled and driven to a delivery van at checkout. Beltora is a front-end demonstration: the products are fictional, no payment is taken and nothing is shipped. The concept was inspired by large online marketplaces such as Amazon, with an original identity, code and 3D models and no affiliation.',
+      features: ['Scroll-driven travel in which the belt, the goods and the camera move together through six coloured departments', '24 products modelled in code, with a choice of colours, that can be turned by dragging and viewed up close', 'Suction arm that lifts each product off the belt and packs it into a carton that shows up to 18 items', 'Checkout sequence where the carton is closed, taped and labelled, and the robot takes it to the van', 'Search with suggestions, synonyms and tolerance for small typing mistakes', 'Catalogue page with department, price and deal filters, four sort orders and four deals of the day', 'Cart with a free delivery threshold, three delivery options, saved products and orders with a five-step timeline', 'Keyboard and screen reader support, reduced motion, adaptive resolution, and layouts for desktop, tablet and phone'] },
     { id: 'spoola', title: 'SPOOLA', repo: 'SPOOLA', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['Angular 22', 'TypeScript', 'Vite 8', 'Three.js', 'Angular Three', 'GSAP', 'ScrollTrigger', 'Lenis', 'Vitest', 'HTML5', 'CSS3'],
       desc: '3D social feed where every post is printed on a woven ribbon that can be grabbed, pulled and released. Replies loop around the post they answer, a profile is a wooden spool that fills up with every post, and a community becomes cloth. A scroll-driven welcome page leads to a working feed with posts, replies, search, activity and profiles, always with plain text next to the 3D scene. SPOOLA is a front-end demonstration: there is no server, the people and posts are fictional, and everything written stays in the browser. Ribbons, spools and avatars are all generated in code.',
