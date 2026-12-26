@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    manix: { post: '', images: 1, source: 'upload' },
     dirtivo: { post: '', images: 1, source: 'upload' },
     beltora: { post: '', images: 10, source: 'upload' },
     spoola: { post: '', images: 10, source: 'upload' },
@@ -1482,6 +1483,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'manix', title: 'MANIX', repo: 'MANIX', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'go_router', 'SharedPreferences', 'CustomPainter', 'share_plus', 'url_launcher', 'flutter_test'],
+      desc: 'Mobile app built around one idea: describe a task, watch it being worked through step by step, and receive a finished piece to open, edit and share. It produces slide decks, one-page websites, documents, spreadsheets, posters, small games and research briefs. In this version the agent runs on the device with fixed rules, not a language model: it structures and lays out what it is given, does not browse the web, and marks the places only the user can fill. The screen flow was inspired by the public presentation of the Manus app, with an original name, design and code and no affiliation.',
+      features: ['Task composer with seven capability tags, example prompts, three depth levels and pasted notes or spreadsheet rows', 'Task thread where every step ties a knot, with a live view that can be replayed at any moment', 'Notes during the work, change requests afterwards, and earlier versions that can be restored', 'A dedicated editor for each kind of result, with instant saving, undo and redo', 'Spreadsheet with formulas, sorting, totals and a bar chart, and a poster editor with movable layers', 'Export to HTML, Markdown, CSV, SVG or JSON, and sharing through nine services such as Gmail and WhatsApp', 'Twelve templates, a gallery of finished work, and daily, weekday or weekly schedules', 'Colour studio that recolours the whole app while keeping text readable, with light and dark modes'] },
     { id: 'dirtivo', title: 'Dirtivo', repo: 'Dirtivo', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Provider', 'go_router', 'SharedPreferences', 'CustomPainter', 'url_launcher', 'flutter_test'],
       desc: 'Used powersports showroom app where every vehicle stands in its own numbered bay. Riders can browse motorcycles, ATVs and UTVs, read the inspection notes on each vehicle, compare models, estimate monthly payments, value a trade-in, book a visit and request an order. The structure follows a used powersports dealer site, while the name, colours, vehicles, makes, texts and drawings are original. This is a demonstration: stock and reviews are samples, finance and trade-in figures are estimates, and orders, visits and messages stay on the device until a dealer server is connected.',
