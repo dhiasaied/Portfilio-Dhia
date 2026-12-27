@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    jobflux: { post: '', images: 1, source: 'upload' },
     pharmora: { post: '', images: 1, source: 'upload' },
     listenova: { post: '', images: 1, source: 'upload' },
     manix: { post: '', images: 1, source: 'upload' },
@@ -1485,6 +1486,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'jobflux', title: 'JOBFLUX', repo: 'JOBFLUX', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Provider', 'go_router', 'SharedPreferences', 'CustomPainter', 'url_launcher', 'share_plus', 'flutter_test'],
+      desc: 'Mobile app that brings the working method of a sales team to a personal job search: find the right people, companies and jobs, write to them on a schedule, and follow every application from the first save to the signed offer. The built-in directory is invented sample data, while the contacts and applications a user adds are their own and stay on the device. The assistant and email drafts follow written rules, not a language model, and nothing is sent without the user. The workflow was inspired by the public pages of Apollo.io, with an original name, design and code and no affiliation.',
+      features: ['Search across people, companies and jobs, with filters, saved searches and a match score that shows its reasons', 'Pipeline board with six stages, from Saved to Accepted, where cards are moved by hold and drag', 'Sequences of email, call, LinkedIn and to-do steps, turned into a daily task queue', 'Email writer with five purposes and two tones, and a call log with outcome and notes', 'Interviews with a preparation checklist, and applications with history, notes and next step', 'Automations with five triggers and three effects, and analytics by stage and by sequence', 'Contact import from CSV or pasted rows, and export as CSV or JSON', 'Colour studio with six ready-made palettes, light and dark modes, and automatic text contrast'] },
     { id: 'pharmora', title: 'Pharmora', repo: 'Pharmora', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'SQLite', 'Riverpod', 'go_router', 'sqflite', 'Argon2id', 'image_picker', 'flutter_test', 'Python'],
       desc: 'Offline-first pharmacy app that covers the full journey of a customer: browse a catalogue, save favorites, attach a prescription, order with cash on delivery and follow the order. Everything runs on the device, with no server, no remote account and no network call, so it works the same with or without a connection. This is a demonstration: products, prices and stock are sample data, no pharmacy receives the orders, tracking is simulated and the app gives no medical advice.',
