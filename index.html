@@ -1349,6 +1349,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    pharmora: { post: '', images: 1, source: 'upload' },
+    listenova: { post: '', images: 1, source: 'upload' },
     manix: { post: '', images: 1, source: 'upload' },
     dirtivo: { post: '', images: 1, source: 'upload' },
     beltora: { post: '', images: 10, source: 'upload' },
@@ -1483,6 +1485,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'pharmora', title: 'Pharmora', repo: 'Pharmora', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'SQLite', 'Riverpod', 'go_router', 'sqflite', 'Argon2id', 'image_picker', 'flutter_test', 'Python'],
+      desc: 'Offline-first pharmacy app that covers the full journey of a customer: browse a catalogue, save favorites, attach a prescription, order with cash on delivery and follow the order. Everything runs on the device, with no server, no remote account and no network call, so it works the same with or without a connection. This is a demonstration: products, prices and stock are sample data, no pharmacy receives the orders, tracking is simulated and the app gives no medical advice.',
+      features: ['Catalogue of 46 demo products in 7 categories, with search, sorting and filters for price, stock and prescription items', 'Cart with saved quantities, stock checks, undo after removal and a free delivery threshold', 'Checkout with a validated delivery form, cash on delivery and a prescription when an item requires one', 'Prescriptions added from the camera or photo library and kept in the private storage of the app', 'Order history with simulated tracking, reordering, and cancellation that restores the stock', 'Local accounts with salted Argon2id hashes and a pause after five failed attempts', 'Light, dark or system mode, six colours, and hue and intensity sliders that apply immediately', 'Layouts for phones and tablets, checked with enlarged text, plus unit, database and user flow tests'] },
+    { id: 'listenova', title: 'LISTENOVA', repo: 'LISTENOVA', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'just_audio', 'audio_service', 'SharedPreferences', 'Provider', 'go_router', 'CustomPainter', 'share_plus', 'flutter_test', 'Python', 'NumPy', 'SciPy', 'FFmpeg'],
+      desc: 'Music player in which every cover and every progress ring is drawn from the loudness of the song itself. It follows the patterns people know from streaming apps such as Spotify: shelves on Home, a browse grid in Search, a personal library, artist and album pages, and a player that stays within reach. The app is complete without a server or an account: it ships with 24 songs by 8 invented artists and 6 captioned listening lessons, all synthesised by scripts in the repository, and what a listener plays or saves stays on the device. The name, palette, artwork, artists and music are original.',
+      features: ['Player with a loudness ring that is dragged to seek, plus shuffle, repeat, speed from 0.5x to 2x and a sleep timer', 'Song map that shows the intro, verse, chorus and other parts, and jumps to the one that is tapped', 'Station dial with 8 genres and 4 moods, each station built from artist, genre, mood and tempo', 'Instant search over songs, artists, releases, playlists and lessons, with filters and recent searches', 'Library with liked songs, and playlists that can be created, reordered, shared and restored after deletion', 'Listening lessons about pitch and rhythm, with captions in time with the audio', 'Listening statistics counted from real plays: time listened, last seven days, top artists and top songs', 'Colour studio with a three-handle wheel that recolours the whole app while text stays readable'] },
     { id: 'manix', title: 'MANIX', repo: 'MANIX', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Provider', 'go_router', 'SharedPreferences', 'CustomPainter', 'share_plus', 'url_launcher', 'flutter_test'],
       desc: 'Mobile app built around one idea: describe a task, watch it being worked through step by step, and receive a finished piece to open, edit and share. It produces slide decks, one-page websites, documents, spreadsheets, posters, small games and research briefs. In this version the agent runs on the device with fixed rules, not a language model: it structures and lays out what it is given, does not browse the web, and marks the places only the user can fill. The screen flow was inspired by the public presentation of the Manus app, with an original name, design and code and no affiliation.',
