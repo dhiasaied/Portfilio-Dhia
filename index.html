@@ -1349,6 +1349,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    medislot: { post: '', images: 1, source: 'upload' },
+    cordeau: { post: '', images: 1, source: 'upload' },
     talvyn: { post: '', images: 1, source: 'upload' },
     jobflux: { post: '', images: 1, source: 'upload' },
     pharmora: { post: '', images: 1, source: 'upload' },
@@ -1487,6 +1489,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'medislot', title: 'MediSlot', repo: 'MediSlot', logic: 'FastAPI', data: 'PostgreSQL', cats: ['mobile', 'web'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Python', 'FastAPI', 'PostgreSQL', 'scikit-learn', 'MLflow', 'pandas', 'NumPy', 'SQLAlchemy', 'Alembic', 'Riverpod', 'go_router', 'Flutter Web', 'pytest'],
+      desc: 'Appointment platform that helps medical practices lose fewer visits. Patients book, prepare and move their appointments in a mobile app, while the care team works in a web back-office that estimates which visits may be missed, adapts reminders, refills freed slots from a waiting list and prepares a summary for the doctor. Staff stay in charge: urgency levels are a triage aid they review and can override, and the project never gives a medical diagnosis. All people, visits and results are synthetic, and it has not been validated for clinical use.',
+      features: ['Patient booking by name or specialty, with moving, cancelling and an earlier-time waiting list', 'No-show estimate from booking delay and attendance history, with models compared and tracked in MLflow', 'Reminder agent that adapts the number of messages to the estimate and avoids night hours', 'Waiting-list agent that offers freed slots by priority, waiting time and preferred practitioner, with a log of each decision', 'Pre-visit questionnaire with emergency guidance, and a doctor summary that shows its sources', 'Back-office with schedule, triage, reminders, patient records and an overbooking simulation approved by a person', 'Role-based access, encrypted clinical text, Argon2 passwords, rotating tokens and an audit log', 'Colour ring with 48 hues, light and dark modes, tested text contrast and layouts from phone to desktop'] },
+    { id: 'cordeau', title: 'Cordeau', repo: 'Cordeau', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Shelf', 'SQLite', 'Riverpod', 'Drift', 'go_router', 'flutter_secure_storage', 'Argon2id', 'PDF reports'],
+      desc: 'Construction site monitoring app that brings the project owner, architect, engineering office and contractors into one shared space, where each person sees and does what their role allows. A cordeau is the string line a mason stretches between two stakes so that everyone builds to the same mark, and that taut line shows progress throughout the interface. The project combines a Flutter app with a French interface, a Dart server and a package of business rules used by both. Field entry keeps working without a network, and every permission is enforced on the server. The site shown is demonstration data, and a pilot on a real site is a future step.',
+      features: ['Sites with four roles, single-use invitation codes and a server-checked permission matrix', 'Tasks with assignee, priority, due date, progress and validation, plus a two-week schedule', 'Plans and documents with versions, approval stamps and observations pinned on the drawing', 'Observations with severity and corrective actions, closed only once every action is validated', 'Site journal, photos, visits and meeting reports, with discussions and activity history', 'Offline journal, photos, observations and task updates, synchronised later with conflict handling', 'Personal daily view, site summary with progress by trade, and PDF reports for a chosen period', 'Colour wheel theming in light and dark modes, large touch targets, and layouts for phones and tablets'] },
     { id: 'talvyn', title: 'Talvyn', repo: 'Talvyn', logic: 'Dart', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Supabase', 'PostgreSQL', 'Riverpod', 'go_router', 'Drift', 'SQLite', 'flutter_local_notifications', 'flutter_secure_storage', 'Node.js'],
       desc: 'Professional messaging app where candidates and recruiters meet around real job posts. Recruiters publish jobs, candidates apply, and both talk in real time in the same place. Conversations stay readable offline, and messages written without a connection are sent when it returns. Screens read from a local database that a sync engine keeps in step with Supabase, and access rules in the database limit each person to the data they are allowed to see. The app is covered by automated tests with a local test server, and checks on a hosted Supabase project and on physical devices are the next step.',
@@ -4488,7 +4498,7 @@
   ];
   function stackline(p) {
     const parts = LAYERS.map(([label, names]) => {
-      const hit = (label === 'Logic' && p.logic) || names.map(n => p.tech.find(x => isTech(x, n))).find(Boolean);
+      const hit = (label === 'Logic' && p.logic) || (label === 'Data' && p.data) || names.map(n => p.tech.find(x => isTech(x, n))).find(Boolean);
       return hit ? `<span class="layer"><small>${label}</small><b>${esc(hit)}</b></span>` : '';
     }).filter(Boolean);
     return parts.length ? `<div class="stackline" aria-label="Architecture">${parts.join(`<span class="arrow" aria-hidden="true">${icon('i-right')}</span>`)}</div>` : '';
