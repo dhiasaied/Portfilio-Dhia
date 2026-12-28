@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    trokari: { post: '', images: 1, source: 'upload' },
     medislot: { post: '', images: 1, source: 'upload' },
     cordeau: { post: '', images: 1, source: 'upload' },
     talvyn: { post: '', images: 1, source: 'upload' },
@@ -1489,6 +1490,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'trokari', title: 'Trokari', repo: 'Trokari', logic: 'NestJS', data: 'PostgreSQL', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'NestJS', 'GraphQL', 'PostgreSQL', 'TypeScript', 'Dart', 'Riverpod', 'go_router', 'Apollo Server', 'TypeORM', 'WebSocket', 'Argon2id', 'JWT', 'Jest', 'Docker', 'GitHub Actions'],
+      desc: 'Mobile marketplace where individuals and professionals sell and exchange car accessories. It answers the two questions that stop most trades: will it fit my car, and is this swap fair? A matching engine compares both sides of every possible exchange, suggests the cash that would level it and explains its reasons. Offers are negotiated inside a conversation, and a trade closes only when both people confirm the handover. The engine runs inside the API with no external AI service, and all listings, people and figures in the demo are synthetic.',
+      features: ['Swap suggestions that weigh what both sides want, the difference in value and the distance, each with its reasons', 'Saved cars, with a fit check on every listing by make, model and year', 'Offers with items, cash or both, which can be accepted, countered, declined or withdrawn', 'Live messaging with the current offer inside the conversation', 'Listings with up to six photos, vehicle compatibility and a wish list, plus search by text, car, price and city', 'Business dashboard with key figures, trend chart, view-to-trade funnel and unmet demand', 'Administration with business verification, reported listings and training of the ranking model', 'Two-colour theme chosen on a wheel, in light and dark modes, with tested text contrast'] },
     { id: 'medislot', title: 'MediSlot', repo: 'MediSlot', logic: 'FastAPI', data: 'PostgreSQL', cats: ['mobile', 'web'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'Dart', 'Python', 'FastAPI', 'PostgreSQL', 'scikit-learn', 'MLflow', 'pandas', 'NumPy', 'SQLAlchemy', 'Alembic', 'Riverpod', 'go_router', 'Flutter Web', 'pytest'],
       desc: 'Appointment platform that helps medical practices lose fewer visits. Patients book, prepare and move their appointments in a mobile app, while the care team works in a web back-office that estimates which visits may be missed, adapts reminders, refills freed slots from a waiting list and prepares a summary for the doctor. Staff stay in charge: urgency levels are a triage aid they review and can override, and the project never gives a medical diagnosis. All people, visits and results are synthetic, and it has not been validated for clinical use.',
