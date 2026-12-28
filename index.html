@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    reamwork: { post: '', images: 10, source: 'upload' },
     trokari: { post: '', images: 1, source: 'upload' },
     medislot: { post: '', images: 1, source: 'upload' },
     cordeau: { post: '', images: 1, source: 'upload' },
@@ -1490,6 +1491,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'reamwork', title: 'Reamwork', repo: 'Reamwork', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['Angular 22', 'TypeScript', 'Vite 8', 'Three.js', 'Angular Three', 'GSAP', 'Lenis', 'pdf-lib', 'PDF.js', 'Web Workers', 'fflate', 'Vitest', 'HTML5', 'CSS3'],
+      desc: 'Interactive 3D paper workshop for PDF files, where every tool is a small enamelled machine on a cutting mat: a stapler merges, a guillotine splits, a book press compresses and a strongbox locks. The machines do real work. When a visitor chooses a file, its own pages are printed on the paper in the scene, the machine runs and a real result is ready to download. Everything is processed in the browser tab, with no backend, no account and no upload. The machines, paper and textures are generated in code.',
+      features: ['Fourteen PDF tools, including merge, split, organise, rotate, crop, compress, watermark, page numbers and sign', 'Assembly line that chains several machines and remembers its settings on the device, without passwords', 'Conversion from PDF to images or text, and from images to PDF, with ZIP download for several results', 'AES-256 protection with printing and copying permissions, and removal of a password the user already knows', 'Live proof of rotation, watermark and page numbers, made by the same engine that produces the file', 'Interactive machines that can be turned, pressed and run, with camera flights between tools', 'PDF editing in a Web Worker, and a security policy that limits connections to the page origin', 'Keyboard support, reduced motion, and a plain list of working tools when WebGL 2 is missing'] },
     { id: 'trokari', title: 'Trokari', repo: 'Trokari', logic: 'NestJS', data: 'PostgreSQL', cats: ['mobile'], updated: '2026-12', featured: true,
       tech: ['Flutter', 'NestJS', 'GraphQL', 'PostgreSQL', 'TypeScript', 'Dart', 'Riverpod', 'go_router', 'Apollo Server', 'TypeORM', 'WebSocket', 'Argon2id', 'JWT', 'Jest', 'Docker', 'GitHub Actions'],
       desc: 'Mobile marketplace where individuals and professionals sell and exchange car accessories. It answers the two questions that stop most trades: will it fit my car, and is this swap fair? A matching engine compares both sides of every possible exchange, suggests the cash that would level it and explains its reasons. Offers are negotiated inside a conversation, and a trade closes only when both people confirm the handover. The engine runs inside the API with no external AI service, and all listings, people and figures in the demo are synthetic.',
