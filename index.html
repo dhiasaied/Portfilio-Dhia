@@ -1349,6 +1349,8 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    pixelroom: { post: '', images: 10, source: 'upload' },
+    talmivo: { post: '', images: 1, source: 'upload' },
     cardfusion: { post: '', images: 10, source: 'upload' },
     reamwork: { post: '', images: 10, source: 'upload' },
     trokari: { post: '', images: 1, source: 'upload' },
@@ -1492,6 +1494,14 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'pixelroom', title: 'Pixelroom', repo: 'Pixelroom', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GSAP', 'ScrollTrigger', 'Drei', 'Lenis', 'Zustand', 'Web Audio API', 'Vitest', 'Playwright', 'JavaScript', 'HTML5', 'CSS3'],
+      desc: 'First-person 3D exploration game for the browser, where every ball is a pixel and every full ball pit reveals a picture. A scroll story walks the visitor through the building, then the game opens 200 rooms on ten floors, joined by corridors, a lift, staircases, locked doors and hidden passages. Players return scattered balls to their pits, find keepsakes and solve challenges. When the shift ends the lights go out, and they must find the lamp that stays on before the caretaker comes. Everything visible is made in code.',
+      features: ['200 rooms on ten floors, each with its own story line, size, furniture and light', '67 ball pits of 196 to 384 places, where each ball drops into the place that matches its colour', 'Ten kinds of challenge, including target throw, light floor, pairs, number memory and counting lock', 'Scroll story with a title made of balls that react to the pointer and fall as the page moves', 'After-hours phase with failing lamps, a torch and a caretaker who approaches in the dark', 'Coins, stars, tools and abilities, with secret doors and floors that open as the player progresses', 'Floor plans that fill in during exploration, a picture gallery and progress saved in the browser', 'Rooms streamed around the player, custom ball physics, adaptive resolution and touch controls'] },
+    { id: 'talmivo', title: 'Talmivo', repo: 'Talmivo', logic: 'Firebase', data: 'SQLite', cats: ['mobile'], updated: '2026-12', featured: true,
+      tech: ['Flutter', 'Dart', 'Firebase', 'SQLite', 'Riverpod', 'go_router', 'Cloud Firestore', 'Cloud Functions', 'Cloud Storage', 'Cloud Messaging', 'Node.js', 'flutter_secure_storage', 'Phosphor Icons'],
+      desc: 'Companion app for students, parents and teachers that brings progress, homework, results, schedule and messages into one place, in French, Arabic and English, even offline. Students follow their day and practise weak skills, parents follow their children and book meetings, and teachers publish homework, results and attendance. The design starts from a school notebook, with a margin line that runs through lists and timelines. The app opens in a demonstration mode with invented people and data, and its AI comments are hand-written samples labelled as such.',
+      features: ['Three roles, each with its own dashboard, rights and linked or class data', 'Skills map, one chart per subject, assessment history and strengths to improve', 'Homework with written answers, photos or PDF files, drafts, marks and teacher comments', 'Quizzes linked to weak skills, weekly goals, streaks and seven badges based on real activity', 'Offline-first work, with changes saved in SQLite and sent when the connection returns', 'Conversations with attachments, read status and reporting, plus reminders with quiet hours', 'Attendance, meeting booking and a progress report exported to PDF in three languages', 'Full right-to-left Arabic layout, light and dark modes, and eight notebook cover colours'] },
     { id: 'cardfusion', title: 'CardFusion', repo: 'CardFusion', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GSAP', 'Drei', 'Lenis', 'Zustand', 'Web Audio API', 'JavaScript', 'HTML5', 'CSS3'],
       desc: '3D poker deckbuilder for the browser, where two cards can become one. The player holds eight cards, chooses up to five and scores them as a hand. Once a round, the crucible melts two cards into a single card that counts as both ranks and both suits, which makes hands such as five kings possible. The game and its presentation site share one long 3D poker table, so visitors scroll to discover the rules and then play without leaving the page. It is played for points only, with no real money, purchases or accounts.',
