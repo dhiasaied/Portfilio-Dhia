@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    cardfusion: { post: '', images: 10, source: 'upload' },
     reamwork: { post: '', images: 10, source: 'upload' },
     trokari: { post: '', images: 1, source: 'upload' },
     medislot: { post: '', images: 1, source: 'upload' },
@@ -1491,6 +1492,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'cardfusion', title: 'CardFusion', repo: 'CardFusion', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GSAP', 'Drei', 'Lenis', 'Zustand', 'Web Audio API', 'JavaScript', 'HTML5', 'CSS3'],
+      desc: '3D poker deckbuilder for the browser, where two cards can become one. The player holds eight cards, chooses up to five and scores them as a hand. Once a round, the crucible melts two cards into a single card that counts as both ranks and both suits, which makes hands such as five kings possible. The game and its presentation site share one long 3D poker table, so visitors scroll to discover the rules and then play without leaving the page. It is played for points only, with no real money, purchases or accounts.',
+      features: ['Fusion of two ordinary cards into one that keeps both ranks and both suits', 'Eleven poker hands, from High Card to Meltdown, scored card by card as points multiplied by heat', 'Sixteen illustrated catalysts that change the scoring, with five places to hold, reorder or sell them', 'Runs of four rooms and twelve rounds, with a special House rule in the last round of every room', 'Shop between rounds with catalysts, hand lessons and fused cards, plus interest on savings', 'Daily deck shared by everyone on the same date, and runs saved in the browser after every move', 'Card faces, characters and 3D models created in code, with sound effects and music synthesised live', 'Keyboard controls, labelled buttons for screen readers, reduced motion and layouts for phone and tablet'] },
     { id: 'reamwork', title: 'Reamwork', repo: 'Reamwork', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['Angular 22', 'TypeScript', 'Vite 8', 'Three.js', 'Angular Three', 'GSAP', 'Lenis', 'pdf-lib', 'PDF.js', 'Web Workers', 'fflate', 'Vitest', 'HTML5', 'CSS3'],
       desc: 'Interactive 3D paper workshop for PDF files, where every tool is a small enamelled machine on a cutting mat: a stapler merges, a guillotine splits, a book press compresses and a strongbox locks. The machines do real work. When a visitor chooses a file, its own pages are printed on the paper in the scene, the machine runs and a real result is ready to download. Everything is processed in the browser tab, with no backend, no account and no upload. The machines, paper and textures are generated in code.',
