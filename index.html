@@ -1349,6 +1349,9 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    espanavuelo: { post: '', images: 10, source: 'upload' },
+    transivar: { post: '', images: 10, source: 'upload' },
+    tenbell: { post: '', images: 1, source: 'upload' },
     pixelroom: { post: '', images: 10, source: 'upload' },
     talmivo: { post: '', images: 1, source: 'upload' },
     cardfusion: { post: '', images: 10, source: 'upload' },
@@ -1494,6 +1497,18 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'espanavuelo', title: 'Espanavuelo', repo: 'Espanavuelo', logic: 'JavaScript', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['JavaScript', 'Three.js', 'GLSL', 'Vite 8', 'Python', 'Web Audio API', 'Web Workers', 'glTF Transform', 'Draco', 'meshoptimizer', 'Cloudflare Workers', 'Node.js', 'Playwright', 'HTML5', 'CSS3'],
+      desc: 'Open-world 3D game set in Barcelona, built from public data and played in a desktop browser. Players walk, ride a bike, race cars, catch the metro or fly over the rooftops as a pigeon. Street maps, building footprints, terrain, trees, shops and transit timetables are turned into compact city blocks that load around the player. The project is adapted from existing open-source work under the MIT licence, including Boris Bikes by Altan Tutar, and its repository lists the credits for code, data and models. It is independent of the transport operators and companies shown.',
+      features: ['Barcelona Passport, with a stamp for each of 132 monuments visited and photographed, and three routes to finish', 'Four ways to travel: on foot, by bike, by car or as a pigeon', 'Metro, FGC trains and buses positioned by their published timetables', 'City of 593 cells, with a 5 by 5 window built in detail around the player', '127 landmarks with their own model, and interiors to visit such as the Sagrada Familia', 'Bike tricks, missions, street races, police chases and fictional job interviews', 'Searchable city map with directions, photo mode, changing weather and sunlight that follows the real sun', 'Keyboard, mouse or gamepad controls, several quality settings and optional multiplayer'] },
+    { id: 'transivar', title: 'Transivar', repo: 'Transivar', logic: 'FastAPI', data: 'PostgreSQL', cats: ['desktop'], updated: '2026-12', featured: true,
+      tech: ['Python', 'PySide6', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Alembic', 'Pydantic', 'SQLCipher', 'Tesseract OCR', 'Anthropic SDK', 'ReportLab', 'openpyxl', 'Docker', 'Caddy', 'PyInstaller', 'Inno Setup', 'pytest'],
+      desc: 'Windows desktop application for customs brokers and freight forwarders in Tunisia, with an interface in French. It brings partners, shipment files, goods, containers, documents, declarations, duties, deadlines and invoices into one place, shared by several agencies through a central server. When the server cannot be reached, an encrypted local copy lets users continue, and their changes are sent when the connection returns. The demo data and tariff rates are fictional, and calculated duties are estimates.',
+      features: ['Shipment files with automatic numbering, goods, container number validation and status tracking', 'Document reading by PDF text or OCR in French, Arabic and English, where nothing is saved without a user decision', 'Customs declarations with duty and tax calculation from versioned rules, validated before filing', 'Delay risk score out of 100 that shows each cause, its points and the recommended action', 'Deadlines, container return dates and estimated container charges for each carrier', 'Invoices, credit notes and payments with continuous numbering, plus PDF and Excel reports', 'Offline work with a queue of pending changes, automatic merging and a conflict screen', 'Five roles, agency-based access, optional two-factor sign-in, encrypted documents and a verifiable audit log'] },
+    { id: 'tenbell', title: 'Tenbell', repo: 'Tenbell', logic: 'JavaScript', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['JavaScript', 'Three.js', 'HTML5', 'CSS3', 'SVG', 'Web Audio API', 'esbuild', 'Fontsource', 'Node.js', 'Playwright'],
+      desc: 'Collection of ten interactive product concepts behind one 3D brass doorbell panel. Visitors press a bell, or use the directory below it, and enter a working interface with its own identity, layout, navigation, typeface and colour. Each one serves a different trade, from children\'s MRI rehearsal and prosthetics to firework planning, stained glass and oyster farming. A static site with no backend or account, where every company, person and figure is invented.',
+      features: ['Thumpety prepares children for a first MRI scan, and Donwell records where and when a prosthetic leg hurts', 'Willowfall plans firework shows around the wind, and Camework shows how a stained glass window lights a room', 'Corelore logs drill core and shapes a ground model, and Spikemark plans dance formations and finds collisions', 'Ebbhand plans oyster farm work around the tide, and Dampfile turns damp into dated evidence for a landlord', 'Queenright records beehive visits with gloves on, and Pitchmoot places market stalls and explains every pitch', '3D scenes built in code and used only where the task is spatial, redrawn only when something changes', 'Every task possible by keyboard, on a phone and without WebGL, with reduced motion respected', 'Work saved in the browser, with sheets, lists and logs that visitors can save as files'] },
     { id: 'pixelroom', title: 'Pixelroom', repo: 'Pixelroom', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GSAP', 'ScrollTrigger', 'Drei', 'Lenis', 'Zustand', 'Web Audio API', 'Vitest', 'Playwright', 'JavaScript', 'HTML5', 'CSS3'],
       desc: 'First-person 3D exploration game for the browser, where every ball is a pixel and every full ball pit reveals a picture. A scroll story walks the visitor through the building, then the game opens 200 rooms on ten floors, joined by corridors, a lift, staircases, locked doors and hidden passages. Players return scattered balls to their pits, find keepsakes and solve challenges. When the shift ends the lights go out, and they must find the lamp that stays on before the caretaker comes. Everything visible is made in code.',
@@ -4517,7 +4532,7 @@
 
   // Architecture summary derived only from each project's listed technologies
   const LAYERS = [
-    ['UI', ['Angular', 'React', 'Flutter', 'WordPress', 'Twig', 'JavaFX', 'CustomTkinter', 'Processing', 'Three.js', 'HTML5', 'HTML']],
+    ['UI', ['Angular', 'React', 'Flutter', 'WordPress', 'Twig', 'JavaFX', 'CustomTkinter', 'PySide6', 'Processing', 'Three.js', 'HTML5', 'HTML']],
     ['Logic', ['Symfony', 'Node.js', 'Express.js', 'LoopBack', 'PHP', 'Python', 'Java', 'Arduino', 'TypeScript', 'Dart', 'JavaScript']],
     ['Data', ['MySQL', 'SQLite', 'Firebase', 'Doctrine ORM', 'SharedPreferences', 'localStorage', 'JSON']]
   ];
