@@ -1349,6 +1349,7 @@
    */
   /* DEV_MEDIA:START */
   const DEV_MEDIA = {
+    synaptwin: { post: '', images: 10, source: 'upload' },
     espanavuelo: { post: '', images: 10, source: 'upload' },
     transivar: { post: '', images: 10, source: 'upload' },
     tenbell: { post: '', images: 1, source: 'upload' },
@@ -1497,6 +1498,10 @@
   /* Every entry comes from a public repository, its README, or a LinkedIn post. */
   const PROJECTS = [
     // ---------- Featured repositories (detailed READMEs) ----------
+    { id: 'synaptwin', title: 'Synaptwin', repo: 'Synaptwin', logic: 'FastAPI', data: 'SQLite', cats: ['web', '3d'], updated: '2026-12', featured: true,
+      tech: ['React 19', 'Vite 8', 'Three.js', 'React Three Fiber', 'GLSL', 'GSAP', 'Lenis', 'Zustand', 'Python', 'FastAPI', 'Pydantic', 'SQLite', 'WebSocket', 'URDF', 'ROS 2', 'Gazebo', 'pytest', 'Vitest', 'Playwright'],
+      desc: 'Remote robotics education platform where learners drive a simulated robot from the browser, with no hardware to buy. Each learner signs in to a private simulation, controls SYN-1, a wheeled robot with a four-joint arm, reads its sensors live and works through guided exercises. Nerve fibres link the learner\'s neuron to the robot and show every command as it travels. All robot and sensor data is simulated. The lab runs on a built-in simulator, and a ROS 2 and Gazebo backend is written but not yet tested on a real installation.',
+      features: ['3D lab with room, follow and top cameras, plus optional lidar and neural link overlays', 'Hold-to-drive pad or keyboard, with Start, Stop and Reset always on screen', 'Arm control joint by joint, or by moving the tool tip in a straight line with inverse kinematics', 'Live lidar scope, distance, position, heading, turn rate, gripper and contact readings, with a speed chart', 'Eight guided exercises, from a first move to delivering a cube, checked on the server with hints and saved best times', 'Every command accepted, limited or refused by the gateway, with the reason in plain words', 'One isolated simulation per learner, with speed limits and an automatic stop when commands or the connection end', 'Argon2id passwords, HttpOnly cookies, origin checks and rate limits, covered by 81 gateway and 30 web tests'] },
     { id: 'espanavuelo', title: 'Espanavuelo', repo: 'Espanavuelo', logic: 'JavaScript', cats: ['web', '3d'], updated: '2026-12', featured: true,
       tech: ['JavaScript', 'Three.js', 'GLSL', 'Vite 8', 'Python', 'Web Audio API', 'Web Workers', 'glTF Transform', 'Draco', 'meshoptimizer', 'Cloudflare Workers', 'Node.js', 'Playwright', 'HTML5', 'CSS3'],
       desc: 'Open-world 3D game set in Barcelona, built from public data and played in a desktop browser. Players walk, ride a bike, race cars, catch the metro or fly over the rooftops as a pigeon. Street maps, building footprints, terrain, trees, shops and transit timetables are turned into compact city blocks that load around the player. The project is adapted from existing open-source work under the MIT licence, including Boris Bikes by Altan Tutar, and its repository lists the credits for code, data and models. It is independent of the transport operators and companies shown.',
